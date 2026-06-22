@@ -1,0 +1,1001 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+8270-IJKL24,Male,0,No,Yes,30,Yes,No,DSL,Yes,Yes,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),76.62,2298.6,No
+6191-ABCD30,Male,0,Yes,No,53,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),90.64,4803.92,Yes
+6734-WXYZ92,Male,0,No,No,63,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,27.69,1744.47,Yes
+5426-EFGH97,Male,0,No,Yes,11,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,No,One year,Yes,Bank transfer (automatic),116.07,1276.77,No
+9322-WXYZ62,Female,0,No,No,31,No,No phone service,DSL,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,56.23,1743.13,Yes
+1769-IJKL39,Male,0,No,No,49,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Month-to-month,No,Electronic check,89.72,4396.28,Yes
+7949-WXYZ73,Male,0,No,No,19,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,101.27,1924.13,Yes
+6051-ABCD42,Male,0,No,No,12,Yes,No,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,103.49,1241.88,Yes
+5555-WXYZ31,Female,0,No,Yes,15,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),87.3,1309.5,Yes
+7396-IJKL98,Male,1,Yes,No,31,No,No phone service,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,73.17,2268.27,No
+9666-EFGH51,Female,0,Yes,No,43,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,42.35,1821.05,Yes
+3047-IJKL69,Female,0,Yes,No,37,Yes,No,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,106.77,3950.49,No
+1189-WXYZ56,Female,0,Yes,No,29,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,64.31,1864.99,No
+4005-EFGH64,Male,1,No,Yes,26,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,116.15,3019.9,No
+2267-IJKL12,Male,0,No,Yes,2,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,92.14,184.28,Yes
+4556-EFGH16,Male,0,No,No,15,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),42.18,632.7,No
+6393-IJKL98,Male,0,Yes,No,4,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,26.77,107.08,No
+9433-WXYZ18,Female,0,No,No,50,Yes,No,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,93.58,4679.0,No
+8513-ABCD11,Male,0,Yes,Yes,38,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,46.53,1768.14,No
+7235-EFGH69,Female,0,No,No,23,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Bank transfer (automatic),87.34,2008.82,No
+1775-EFGH44,Male,0,No,No,59,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,26.84,1583.56,No
+4152-IJKL59,Male,0,Yes,No,28,Yes,Yes,DSL,No,No,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),80.1,2242.8,No
+4943-IJKL11,Male,1,Yes,Yes,66,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),109.72,7241.52,No
+2021-WXYZ63,Male,0,Yes,No,8,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic),109.29,874.32,No
+4843-WXYZ72,Female,0,No,No,29,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,42.34,1227.86,No
+7873-IJKL43,Female,0,No,No,11,Yes,No,DSL,No,Yes,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),70.54,775.94,Yes
+5297-WXYZ23,Male,0,No,No,18,No,No phone service,Fiber optic,No,No,Yes,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),89.29,1607.22,No
+8629-EFGH71,Female,1,Yes,No,55,Yes,No,DSL,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,87.88,4833.4,No
+7439-ABCD89,Female,0,Yes,No,50,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),97.15,4857.5,Yes
+8916-WXYZ62,Male,0,No,No,14,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),83.61,1170.54,No
+5887-WXYZ98,Male,0,No,Yes,9,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),25.1,225.9,No
+5859-IJKL50,Female,0,Yes,No,11,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),134.66,1481.26,No
+6276-EFGH54,Female,0,Yes,Yes,63,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),28.41,1789.83,No
+1064-ABCD80,Male,0,No,No,67,Yes,Yes,DSL,Yes,Yes,No,Yes,No,No,Two year,Yes,Bank transfer (automatic),94.9,6358.3,No
+3568-IJKL10,Male,0,Yes,No,53,No,No phone service,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),92.53,4904.09,No
+3027-IJKL97,Female,0,Yes,No,39,Yes,No,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,No,Credit card (automatic),99.72,3889.08,No
+6258-EFGH90,Female,0,Yes,No,56,Yes,No,DSL,No,No,No,No,Yes,Yes,Two year,No,Bank transfer (automatic),78.54,4398.24,No
+1391-EFGH44,Female,1,No,Yes,28,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,One year,Yes,Electronic check,98.56,2759.68,No
+6892-WXYZ50,Female,0,No,No,39,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check,113.42,4423.38,No
+4099-EFGH82,Female,0,No,No,25,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Two year,Yes,Credit card (automatic),107.46,2686.5,No
+4104-IJKL32,Male,0,No,Yes,21,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,One year,No,Electronic check,109.92,2308.32,Yes
+9996-EFGH53,Male,0,No,No,10,No,No phone service,Fiber optic,Yes,No,No,Yes,Yes,No,One year,Yes,Bank transfer (automatic),91.14,911.4,Yes
+9154-EFGH74,Male,0,Yes,Yes,43,No,No phone service,DSL,Yes,No,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),84.63,3639.09,No
+9110-WXYZ12,Female,0,No,No,15,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),60.9,913.5,Yes
+4840-ABCD23,Male,0,Yes,No,48,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Credit card (automatic),109.97,5278.56,No
+7938-ABCD88,Female,0,No,Yes,21,Yes,No,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),95.52,2005.92,Yes
+6134-WXYZ51,Male,0,Yes,No,60,Yes,No,DSL,No,Yes,No,No,No,Yes,One year,Yes,Electronic check,77.0,4620.0,No
+8035-ABCD60,Male,1,Yes,Yes,50,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,One year,Yes,Credit card (automatic),119.07,5953.5,No
+1863-EFGH61,Female,0,Yes,Yes,23,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,No,Two year,Yes,Electronic check,105.48,2426.04,No
+6116-IJKL13,Male,0,Yes,Yes,13,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,74.43,967.59,Yes
+2757-ABCD32,Female,0,Yes,No,69,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,One year,No,Electronic check,106.66,7359.54,No
+7374-ABCD24,Male,0,Yes,No,4,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,97.92,391.68,Yes
+4242-ABCD45,Female,0,No,No,72,Yes,Yes,DSL,No,Yes,Yes,No,No,Yes,One year,Yes,Mailed check,91.52,6589.44,Yes
+7668-IJKL80,Female,0,Yes,Yes,9,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,One year,Yes,Mailed check,107.92,971.28,No
+4157-IJKL75,Male,0,No,Yes,35,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),80.62,2821.7,Yes
+3693-IJKL37,Female,0,No,No,21,Yes,No,Fiber optic,No,No,No,Yes,No,No,One year,No,Credit card (automatic),80.82,1697.22,No
+4627-IJKL39,Male,0,No,No,58,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check,107.98,6262.84,No
+6450-IJKL98,Female,0,No,No,18,Yes,Yes,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,No,Electronic check,95.14,1712.52,Yes
+8392-ABCD36,Male,1,No,Yes,72,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),109.06,7852.32,Yes
+7776-IJKL86,Male,0,Yes,No,43,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),90.45,3889.35,Yes
+6864-EFGH79,Male,0,Yes,No,6,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),49.57,297.42,Yes
+6575-EFGH18,Female,0,Yes,No,67,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,49.53,3318.51,No
+5413-ABCD60,Female,0,No,No,12,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,One year,Yes,Credit card (automatic),117.79,1413.48,Yes
+1663-EFGH68,Female,0,No,Yes,12,Yes,No,DSL,No,No,No,No,No,No,Two year,Yes,Mailed check,62.32,747.84,No
+2495-ABCD61,Female,0,Yes,No,66,Yes,Yes,DSL,Yes,No,Yes,Yes,No,Yes,One year,No,Bank transfer (automatic),100.79,6652.14,No
+6232-WXYZ67,Male,0,Yes,No,2,Yes,Yes,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,87.37,174.74,Yes
+2291-WXYZ48,Male,0,No,No,15,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,Yes,Mailed check,107.62,1614.3,No
+8554-ABCD65,Male,0,Yes,No,23,Yes,No,DSL,Yes,Yes,No,No,No,No,One year,Yes,Electronic check,69.91,1607.93,No
+1698-ABCD11,Male,0,No,No,29,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,94.19,2731.51,Yes
+5737-IJKL63,Male,0,No,No,7,Yes,No,DSL,No,Yes,Yes,No,No,No,Two year,Yes,Mailed check,67.91,475.37,Yes
+1854-ABCD10,Male,0,No,Yes,28,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),33.08,926.24,Yes
+6249-ABCD53,Female,0,No,No,14,Yes,No,DSL,No,Yes,Yes,No,No,No,One year,Yes,Bank transfer (automatic),69.81,977.34,No
+6791-WXYZ41,Male,1,No,No,44,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),46.55,2048.2,Yes
+5931-EFGH84,Male,1,No,No,30,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,16.89,506.7,No
+5218-ABCD47,Male,0,No,No,32,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Two year,Yes,Mailed check,100.34,3210.88,No
+3327-ABCD79,Female,0,No,Yes,70,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic),108.18,7572.6,Yes
+8125-EFGH25,Female,0,Yes,No,6,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,120.26,721.56,Yes
+9800-ABCD68,Female,1,Yes,No,27,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes,Two year,Yes,Electronic check,107.81,2910.87,No
+3511-ABCD12,Male,1,Yes,Yes,24,Yes,Yes,DSL,No,Yes,No,Yes,Yes,No,Two year,No,Electronic check,97.69,2344.56,No
+1659-IJKL68,Male,0,Yes,No,34,Yes,Yes,DSL,No,Yes,No,No,No,Yes,One year,Yes,Bank transfer (automatic),88.54,3010.36,No
+7546-WXYZ76,Female,0,No,Yes,40,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Mailed check,81.94,3277.6,Yes
+9338-IJKL80,Male,0,No,No,47,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,No,Electronic check,124.41,5847.27,Yes
+2843-ABCD42,Female,0,Yes,No,24,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,Two year,Yes,Credit card (automatic),111.26,2670.24,No
+2959-IJKL48,Female,0,Yes,No,65,Yes,No,DSL,No,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),66.48,4321.2,Yes
+3385-IJKL10,Female,1,No,No,18,No,No phone service,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),86.8,1562.4,No
+2802-IJKL66,Male,0,Yes,No,44,Yes,Yes,DSL,Yes,No,No,Yes,No,No,Month-to-month,No,Electronic check,81.05,3566.2,No
+7616-WXYZ32,Male,0,Yes,No,57,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,No,Mailed check,93.72,5342.04,No
+6534-WXYZ51,Female,1,No,No,28,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),80.17,2244.76,Yes
+1262-IJKL25,Male,0,No,No,71,Yes,No,DSL,Yes,No,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),68.85,4888.35,No
+9815-ABCD69,Female,0,Yes,No,23,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,95.57,2198.11,Yes
+3049-ABCD57,Male,0,Yes,Yes,34,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,43.81,1489.54,Yes
+5548-ABCD41,Male,0,Yes,No,11,Yes,Yes,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,109.03,1199.33,No
+8158-ABCD28,Male,0,No,Yes,35,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,100.21,3507.35,No
+3255-EFGH29,Female,0,No,No,42,No,No phone service,DSL,Yes,No,Yes,No,No,No,One year,Yes,Bank transfer (automatic),59.75,2509.5,Yes
+7295-WXYZ42,Male,0,Yes,No,28,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),34.31,960.68,No
+2648-IJKL45,Male,0,No,No,24,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,Month-to-month,No,Mailed check,98.95,2374.8,No
+5199-IJKL98,Female,0,No,No,8,Yes,Yes,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,94.28,754.24,No
+1098-ABCD27,Male,0,Yes,No,53,No,No phone service,Fiber optic,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),85.79,4546.87,Yes
+5973-WXYZ75,Female,0,No,No,72,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,94.63,6813.36,Yes
+3869-EFGH89,Male,0,No,Yes,4,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic),96.69,386.76,Yes
+1956-ABCD42,Female,0,Yes,Yes,5,Yes,Yes,DSL,No,Yes,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic),80.19,400.95,Yes
+6699-ABCD23,Male,0,Yes,Yes,49,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),46.1,2258.9,No
+5911-IJKL17,Male,0,No,No,30,No,No phone service,Fiber optic,No,No,No,Yes,Yes,Yes,One year,Yes,Electronic check,99.21,2976.3,No
+2218-ABCD42,Female,0,No,Yes,72,Yes,No,DSL,Yes,No,Yes,No,Yes,No,Month-to-month,No,Electronic check,76.06,5476.32,No
+5555-EFGH95,Female,0,No,No,63,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,117.11,7377.93,No
+4446-WXYZ39,Female,0,No,No,47,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Two year,Yes,Mailed check,113.7,5343.9,No
+4436-EFGH63,Female,1,No,Yes,26,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,48.09,1250.34,No
+6895-EFGH36,Female,0,Yes,No,57,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,One year,No,Credit card (automatic),87.69,4998.33,No
+1225-ABCD39,Male,0,No,No,37,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),108.82,4026.34,No
+8022-IJKL78,Female,0,Yes,Yes,7,Yes,Yes,DSL,No,Yes,No,No,No,No,One year,No,Bank transfer (automatic),75.55,528.85,No
+8996-IJKL28,Female,0,Yes,No,40,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,34.41,1376.4,Yes
+8683-EFGH73,Male,0,No,No,39,No,No phone service,Fiber optic,No,No,Yes,Yes,No,No,Two year,Yes,Bank transfer (automatic),80.61,3143.79,No
+8679-ABCD53,Female,0,No,No,62,Yes,No,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),76.59,4748.58,Yes
+3205-ABCD55,Male,0,Yes,No,53,Yes,No,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,73.68,3905.04,Yes
+4444-WXYZ46,Male,0,No,No,4,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,No,Credit card (automatic),72.82,291.28,Yes
+3327-ABCD55,Male,0,Yes,No,25,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,41.67,1041.75,No
+1606-EFGH69,Male,0,Yes,Yes,7,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Month-to-month,No,Electronic check,80.49,563.43,Yes
+6088-IJKL72,Male,0,Yes,No,28,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,108.96,3050.88,Yes
+1980-IJKL96,Female,1,No,No,69,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),93.54,6454.26,No
+2184-IJKL76,Female,0,No,Yes,67,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),112.55,7540.85,Yes
+9319-WXYZ34,Female,0,Yes,No,20,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,110.17,2203.4,No
+6854-WXYZ67,Male,0,No,No,11,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,45.72,502.92,No
+6442-IJKL55,Female,0,Yes,No,67,No,No phone service,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,81.3,5447.1,No
+4863-WXYZ41,Male,0,No,No,7,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,48.41,338.87,Yes
+5014-WXYZ32,Male,0,Yes,No,23,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Mailed check,112.87,2596.01,No
+4009-EFGH36,Male,0,Yes,No,61,Yes,Yes,DSL,No,Yes,Yes,No,No,No,Two year,Yes,Electronic check,86.56,5280.16,No
+2409-WXYZ26,Male,0,No,No,71,No,No phone service,DSL,No,Yes,Yes,Yes,Yes,No,Two year,Yes,Electronic check,74.66,5300.86,No
+9096-ABCD52,Female,0,Yes,No,34,Yes,Yes,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),119.64,4067.76,Yes
+8343-EFGH51,Male,0,Yes,No,19,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,48.79,927.01,No
+3806-WXYZ59,Male,1,No,No,58,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),31.44,1823.52,No
+9716-IJKL16,Female,0,No,No,9,Yes,Yes,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,93.72,843.48,Yes
+8992-IJKL54,Female,0,Yes,No,48,Yes,No,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,81.18,3896.64,Yes
+3368-IJKL25,Male,0,Yes,No,41,Yes,No,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,85.75,3515.75,No
+7002-EFGH24,Male,0,Yes,No,48,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,43.94,2109.12,Yes
+6919-EFGH72,Male,0,No,Yes,45,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,18.07,813.15,No
+1853-EFGH34,Male,0,Yes,No,25,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),89.07,2226.75,Yes
+4769-EFGH71,Male,0,No,No,25,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),105.74,2643.5,No
+2148-WXYZ67,Male,0,No,Yes,19,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,99.28,1886.32,Yes
+8509-ABCD61,Female,0,Yes,No,39,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,No,Mailed check,107.64,4197.96,Yes
+5777-WXYZ24,Female,0,Yes,No,27,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,Yes,One year,No,Credit card (automatic),112.61,3040.47,No
+3491-ABCD17,Female,1,Yes,No,63,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,105.31,6634.53,Yes
+4124-IJKL14,Male,0,Yes,Yes,68,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),85.68,5826.24,No
+6222-IJKL15,Male,0,No,No,19,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),88.68,1684.92,No
+1876-IJKL56,Male,0,Yes,No,28,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),33.85,947.8,No
+7966-IJKL61,Female,0,Yes,Yes,33,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,No,One year,No,Mailed check,107.55,3549.15,No
+7799-ABCD39,Male,0,No,No,10,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,Yes,Two year,No,Electronic check,103.23,1032.3,No
+5752-IJKL72,Male,0,Yes,No,30,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,Two year,Yes,Electronic check,104.38,3131.4,No
+6177-EFGH71,Male,0,No,Yes,22,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),115.77,2546.94,No
+3838-EFGH18,Male,0,Yes,No,3,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Credit card (automatic),114.61,343.83,Yes
+2931-ABCD10,Female,0,No,No,48,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),92.46,4438.08,No
+2081-WXYZ10,Male,0,No,No,2,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Two year,No,Bank transfer (automatic),105.09,210.18,Yes
+8805-WXYZ57,Female,0,No,Yes,54,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),114.34,6174.36,No
+4672-IJKL10,Female,0,No,Yes,6,Yes,No,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),73.59,441.54,Yes
+4343-ABCD73,Female,0,Yes,Yes,40,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Month-to-month,No,Credit card (automatic),90.39,3615.6,Yes
+1580-WXYZ76,Male,0,Yes,No,2,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,Two year,Yes,Bank transfer (automatic),102.97,205.94,Yes
+4147-WXYZ25,Male,0,No,No,2,Yes,No,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check,78.42,156.84,Yes
+4506-ABCD95,Male,0,No,Yes,55,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,119.01,6545.55,Yes
+3744-ABCD87,Male,1,Yes,Yes,72,Yes,Yes,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),89.3,6429.6,Yes
+6188-EFGH71,Male,0,Yes,No,60,No,No phone service,DSL,Yes,Yes,No,No,No,No,One year,No,Mailed check,56.48,3388.8,No
+7617-IJKL94,Male,0,Yes,No,6,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,No,Electronic check,100.48,602.88,No
+8421-WXYZ32,Female,0,Yes,No,19,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),31.41,596.79,Yes
+6881-WXYZ78,Female,0,Yes,No,27,Yes,No,DSL,No,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),65.64,1772.28,No
+3849-IJKL19,Female,0,No,No,1,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),107.34,107.34,Yes
+7905-EFGH67,Female,1,Yes,Yes,33,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,90.39,2982.87,Yes
+5611-IJKL33,Female,1,Yes,No,40,Yes,No,DSL,No,No,Yes,Yes,Yes,No,One year,No,Bank transfer (automatic),76.99,3079.6,No
+9527-EFGH11,Female,0,No,No,32,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,110.4,3532.8,Yes
+7303-EFGH93,Female,0,No,No,69,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic),96.83,6681.27,No
+2687-IJKL59,Male,0,No,No,17,No,No phone service,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Electronic check,99.39,1689.63,No
+3427-ABCD42,Female,0,No,Yes,8,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),33.0,264.0,Yes
+6052-EFGH52,Female,1,Yes,Yes,57,Yes,Yes,DSL,No,No,Yes,No,Yes,No,Month-to-month,No,Credit card (automatic),89.62,5108.34,No
+6732-IJKL76,Female,0,No,No,42,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,No,Mailed check,91.49,3842.58,No
+6536-IJKL83,Male,0,No,Yes,9,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),32.24,290.16,Yes
+2066-IJKL38,Female,1,Yes,Yes,35,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),106.87,3740.45,Yes
+5107-EFGH55,Female,0,No,Yes,71,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Two year,Yes,Electronic check,112.39,7979.69,No
+9945-EFGH96,Male,0,No,Yes,53,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,84.79,4493.87,Yes
+9967-ABCD35,Female,1,Yes,No,54,Yes,No,DSL,No,Yes,No,No,Yes,No,Two year,No,Electronic check,74.54,4025.16,No
+1417-EFGH16,Female,0,Yes,Yes,25,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,Yes,Two year,Yes,Electronic check,118.51,2962.75,Yes
+4267-WXYZ84,Female,0,Yes,No,67,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,One year,No,Credit card (automatic),92.09,6170.03,No
+1412-IJKL45,Female,0,Yes,No,62,Yes,No,DSL,No,Yes,Yes,No,No,No,Two year,Yes,Credit card (automatic),65.33,4050.46,Yes
+1728-ABCD45,Female,0,Yes,No,55,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Two year,No,Electronic check,77.96,4287.8,No
+6988-ABCD33,Female,0,No,Yes,46,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,23.71,1090.66,Yes
+3786-ABCD45,Male,0,Yes,No,24,No,No phone service,DSL,Yes,Yes,No,No,No,No,Month-to-month,No,Mailed check,55.18,1324.32,No
+6073-ABCD33,Male,1,No,Yes,46,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,105.45,4850.7,Yes
+7806-WXYZ46,Male,0,No,No,22,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,32.28,710.16,No
+4440-EFGH22,Female,0,No,No,11,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,One year,Yes,Electronic check,106.22,1168.42,Yes
+3914-ABCD39,Male,0,No,No,48,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,112.61,5405.28,Yes
+9787-IJKL98,Female,0,Yes,No,8,No,No phone service,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),102.26,818.08,Yes
+2365-ABCD68,Female,0,Yes,No,39,Yes,No,DSL,No,Yes,Yes,Yes,No,No,One year,No,Bank transfer (automatic),76.92,2999.88,No
+8186-ABCD21,Male,0,No,No,35,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,108.22,3787.7,No
+8400-EFGH85,Female,0,No,No,49,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),111.46,5461.54,Yes
+5360-EFGH37,Female,0,No,No,46,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),29.02,1334.92,No
+1717-EFGH61,Male,0,Yes,No,38,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),29.72,1129.36,Yes
+5946-WXYZ25,Male,0,No,No,8,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,47.17,377.36,Yes
+5980-ABCD21,Male,0,Yes,No,54,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),33.76,1823.04,No
+8192-IJKL94,Male,0,No,No,37,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),87.72,3245.64,Yes
+8651-ABCD32,Male,0,No,No,40,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,93.42,3736.8,No
+2167-ABCD48,Female,0,Yes,No,34,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,34.31,1166.54,No
+3156-ABCD51,Female,0,No,Yes,17,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),100.79,1713.43,Yes
+6305-EFGH23,Female,0,Yes,No,33,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),41.79,1379.07,Yes
+5729-ABCD44,Female,0,Yes,Yes,47,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Credit card (automatic),86.64,4072.08,No
+6334-ABCD84,Female,0,No,No,52,No,No phone service,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),104.91,5455.32,No
+7801-EFGH85,Male,0,No,Yes,9,No,No phone service,Fiber optic,No,No,No,Yes,No,No,Two year,Yes,Bank transfer (automatic),78.23,704.07,No
+8241-WXYZ26,Male,0,No,Yes,33,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,22.46,741.18,Yes
+2542-WXYZ22,Male,0,No,No,60,Yes,Yes,DSL,Yes,No,Yes,Yes,No,No,Two year,Yes,Electronic check,87.08,5224.8,Yes
+2191-WXYZ18,Female,0,No,No,21,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,Two year,Yes,Credit card (automatic),103.76,2178.96,No
+7938-WXYZ75,Male,0,No,Yes,58,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,No,Electronic check,100.26,5815.08,Yes
+2540-ABCD46,Male,0,No,No,69,Yes,No,DSL,Yes,Yes,No,No,Yes,No,One year,No,Electronic check,83.89,5788.41,No
+6541-EFGH17,Male,0,Yes,Yes,10,No,No phone service,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),83.3,833.0,Yes
+2365-IJKL26,Female,0,No,Yes,6,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,One year,No,Bank transfer (automatic),105.62,633.72,Yes
+9702-EFGH98,Male,0,Yes,No,13,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,99.76,1296.88,Yes
+2324-IJKL45,Female,0,No,No,65,No,No phone service,DSL,No,Yes,Yes,No,Yes,Yes,Two year,No,Electronic check,77.7,5050.5,No
+4141-IJKL40,Female,0,Yes,Yes,20,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,112.15,2243.0,No
+2810-ABCD63,Female,0,Yes,No,57,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Two year,Yes,Electronic check,94.57,5390.49,No
+5186-WXYZ28,Male,0,Yes,Yes,46,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),106.91,4917.86,Yes
+5268-ABCD67,Male,0,No,No,8,Yes,No,DSL,Yes,No,Yes,Yes,Yes,Yes,Two year,Yes,Electronic check,98.87,790.96,No
+7619-IJKL70,Female,1,Yes,No,10,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),29.53,295.3,Yes
+4072-EFGH86,Female,0,Yes,No,67,Yes,No,Fiber optic,No,No,No,No,No,Yes,One year,No,Credit card (automatic),92.72,6212.24,No
+1504-EFGH34,Female,1,No,No,11,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),113.43,1247.73,Yes
+1823-ABCD47,Female,0,No,No,12,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,127.11,1525.32,Yes
+1133-WXYZ53,Female,0,Yes,No,10,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Mailed check,105.08,1050.8,No
+7316-ABCD56,Female,0,Yes,Yes,25,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Mailed check,126.26,3156.5,No
+5175-WXYZ94,Male,1,Yes,No,49,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,107.01,5243.49,No
+6348-IJKL28,Female,0,Yes,No,49,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,No,Two year,Yes,Credit card (automatic),92.53,4533.97,No
+7190-ABCD58,Female,0,No,Yes,11,No,No phone service,Fiber optic,No,No,No,Yes,No,No,One year,No,Mailed check,78.1,859.1,No
+6645-EFGH40,Female,0,No,Yes,62,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),129.5,8029.0,No
+4584-ABCD63,Male,0,No,No,36,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,89.65,3227.4,No
+9053-EFGH25,Male,0,Yes,No,39,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,No,Electronic check,92.01,3588.39,No
+9662-ABCD84,Male,0,No,Yes,53,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),102.37,5425.61,No
+2353-IJKL25,Female,0,No,Yes,56,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),106.62,5970.72,Yes
+6063-WXYZ85,Male,0,No,No,1,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,30.47,30.47,No
+8575-IJKL17,Female,0,No,No,56,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,No,Mailed check,93.82,5253.92,Yes
+7819-WXYZ17,Male,0,No,No,4,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,104.49,417.96,Yes
+3745-IJKL59,Male,0,No,No,30,Yes,No,Fiber optic,No,No,No,No,No,No,One year,No,Bank transfer (automatic),75.61,2268.3,No
+1539-IJKL50,Male,1,Yes,Yes,12,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,23.45,281.4,No
+5835-IJKL36,Male,0,No,No,35,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,No,Bank transfer (automatic),126.74,4435.9,Yes
+8102-ABCD82,Male,0,No,No,52,No,No phone service,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),103.49,5381.48,Yes
+7132-IJKL86,Female,0,No,No,31,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),91.39,2833.09,Yes
+3779-IJKL38,Male,0,Yes,Yes,68,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,25.31,1721.08,Yes
+2581-EFGH15,Female,0,No,No,52,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,49.34,2565.68,Yes
+6713-EFGH78,Male,0,No,No,7,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),26.48,185.36,Yes
+2838-ABCD75,Female,0,Yes,No,22,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Electronic check,98.1,2158.2,Yes
+1009-IJKL39,Female,0,Yes,No,56,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,No,Electronic check,83.23,4660.88,No
+8409-EFGH14,Female,0,No,Yes,58,Yes,Yes,DSL,Yes,Yes,No,No,No,Yes,Two year,No,Electronic check,97.09,5631.22,No
+2015-ABCD74,Female,0,No,No,64,Yes,Yes,DSL,Yes,Yes,No,Yes,No,Yes,Month-to-month,No,Mailed check,96.31,6163.84,No
+3193-IJKL58,Female,0,No,No,12,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,31.67,380.04,No
+8449-EFGH98,Male,1,Yes,No,7,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Mailed check,88.89,622.23,Yes
+4925-EFGH36,Female,0,No,No,55,Yes,Yes,DSL,No,No,Yes,Yes,No,No,One year,No,Credit card (automatic),84.26,4634.3,No
+5784-ABCD42,Female,0,Yes,No,62,Yes,Yes,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),104.14,6456.68,Yes
+2633-ABCD10,Male,0,Yes,No,55,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,99.43,5468.65,No
+1404-IJKL64,Female,0,Yes,No,36,Yes,No,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,75.82,2729.52,No
+3000-ABCD14,Male,0,Yes,Yes,24,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),118.92,2854.08,No
+6989-EFGH62,Male,0,Yes,No,44,Yes,Yes,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),118.69,5222.36,No
+8190-ABCD62,Male,0,Yes,No,17,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,69.98,1189.66,No
+5809-WXYZ92,Male,0,Yes,No,2,No,No phone service,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),105.85,211.7,Yes
+8245-ABCD10,Female,0,Yes,No,13,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,Yes,One year,No,Mailed check,107.51,1397.63,No
+5780-ABCD13,Male,0,No,No,31,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,87.03,2697.93,Yes
+6565-ABCD41,Female,0,No,No,28,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,One year,Yes,Credit card (automatic),111.68,3127.04,No
+4419-EFGH81,Female,0,Yes,No,60,Yes,No,Fiber optic,Yes,No,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),91.5,5490.0,No
+1249-WXYZ63,Male,0,No,No,27,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),129.01,3483.27,No
+1770-EFGH59,Female,0,Yes,No,15,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Two year,Yes,Mailed check,108.31,1624.65,No
+5363-ABCD63,Male,0,No,Yes,33,Yes,Yes,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check,94.38,3114.54,No
+9427-ABCD66,Male,0,Yes,Yes,20,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),48.69,973.8,No
+7544-IJKL56,Male,0,Yes,No,42,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,48.69,2044.98,Yes
+2252-ABCD23,Male,0,No,Yes,12,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),25.64,307.68,No
+5673-EFGH60,Female,0,No,Yes,23,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,93.46,2149.58,No
+7881-WXYZ59,Female,0,No,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,31.07,2237.04,No
+7241-WXYZ39,Male,1,No,No,14,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,43.8,613.2,Yes
+8002-EFGH72,Female,0,No,No,25,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),25.57,639.25,Yes
+2331-ABCD47,Male,0,Yes,No,31,Yes,Yes,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Credit card (automatic),96.78,3000.18,No
+8648-IJKL88,Male,0,Yes,No,54,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,No,One year,Yes,Mailed check,113.28,6117.12,No
+6115-WXYZ60,Male,0,Yes,No,5,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),19.68,98.4,No
+3180-ABCD13,Female,0,Yes,Yes,13,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,101.82,1323.66,Yes
+1137-IJKL26,Female,1,No,No,28,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,No,Credit card (automatic),99.12,2775.36,No
+6449-ABCD93,Female,1,No,No,43,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,33.25,1429.75,No
+5164-WXYZ15,Female,0,Yes,No,47,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),119.51,5616.97,Yes
+6569-ABCD52,Male,1,No,No,71,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,Two year,Yes,Credit card (automatic),98.88,7020.48,Yes
+2906-EFGH32,Female,1,No,No,38,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,No,Electronic check,107.4,4081.2,No
+8350-IJKL84,Female,0,Yes,Yes,67,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,18.72,1254.24,No
+7031-IJKL13,Female,1,Yes,No,62,Yes,No,DSL,Yes,Yes,No,Yes,No,No,Month-to-month,No,Credit card (automatic),71.11,4408.82,No
+9472-EFGH76,Male,0,Yes,No,39,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,104.71,4083.69,Yes
+1666-ABCD41,Male,0,Yes,No,37,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic),105.74,3912.38,No
+7777-EFGH28,Female,0,Yes,Yes,8,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,No,Credit card (automatic),101.28,810.24,Yes
+8956-ABCD91,Female,0,No,No,52,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,113.53,5903.56,Yes
+5777-ABCD31,Female,1,Yes,No,33,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),30.47,1005.51,No
+7981-ABCD14,Female,0,Yes,Yes,42,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),30.33,1273.86,Yes
+7376-IJKL55,Male,0,No,No,27,Yes,No,DSL,No,No,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),60.36,1629.72,No
+3593-ABCD87,Male,0,No,No,8,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Electronic check,109.51,876.08,No
+8240-WXYZ56,Female,1,No,No,23,No,No phone service,DSL,No,Yes,No,No,Yes,No,One year,Yes,Electronic check,62.75,1443.25,No
+6240-WXYZ65,Female,1,Yes,No,64,Yes,No,DSL,Yes,Yes,Yes,Yes,No,No,Month-to-month,No,Electronic check,75.16,4810.24,No
+7493-EFGH72,Male,0,Yes,No,20,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic),115.76,2315.2,No
+5143-ABCD90,Female,0,No,No,16,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),30.8,492.8,Yes
+2276-IJKL88,Male,0,Yes,No,17,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),26.38,448.46,No
+1302-EFGH65,Female,0,Yes,Yes,19,No,No phone service,DSL,No,No,No,Yes,No,Yes,One year,Yes,Mailed check,60.42,1147.98,No
+9717-WXYZ37,Female,0,No,No,8,Yes,No,DSL,No,Yes,Yes,No,Yes,No,Two year,No,Electronic check,78.8,630.4,No
+9150-WXYZ97,Female,0,No,Yes,38,Yes,No,Fiber optic,No,Yes,No,No,No,No,Two year,Yes,Bank transfer (automatic),86.23,3276.74,Yes
+1364-WXYZ23,Male,0,Yes,Yes,38,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),91.12,3462.56,Yes
+6126-EFGH32,Male,0,No,No,53,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),98.13,5200.89,Yes
+3797-EFGH27,Female,0,Yes,No,31,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),19.18,594.58,No
+8673-WXYZ24,Female,0,Yes,No,44,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),41.59,1829.96,No
+9152-EFGH37,Female,0,Yes,No,60,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),110.06,6603.6,No
+9905-EFGH66,Female,0,Yes,No,17,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),40.85,694.45,No
+2296-EFGH95,Female,0,Yes,Yes,39,No,No phone service,Fiber optic,No,Yes,No,No,Yes,No,Two year,Yes,Mailed check,80.47,3138.33,No
+8641-WXYZ53,Female,0,No,No,42,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,Yes,Month-to-month,No,Credit card (automatic),120.2,5048.4,Yes
+5632-ABCD22,Male,0,No,No,48,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic),87.48,4199.04,Yes
+7168-IJKL19,Female,0,No,No,12,Yes,No,DSL,No,No,Yes,Yes,Yes,No,Two year,No,Mailed check,75.95,911.4,No
+9258-ABCD27,Female,0,Yes,No,18,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,29.24,526.32,No
+7371-EFGH95,Male,0,Yes,No,6,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Two year,Yes,Electronic check,94.15,564.9,Yes
+8943-IJKL92,Female,0,Yes,No,43,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,122.24,5256.32,No
+3472-ABCD15,Male,0,Yes,Yes,35,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,One year,Yes,Electronic check,113.16,3960.6,No
+3739-WXYZ73,Female,1,Yes,No,54,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,One year,No,Electronic check,93.72,5060.88,Yes
+2761-EFGH65,Male,0,No,No,62,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,64.73,4013.26,Yes
+1876-WXYZ42,Male,0,No,No,69,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,127.63,8806.47,Yes
+2460-WXYZ30,Male,1,No,Yes,16,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,One year,Yes,Credit card (automatic),106.08,1697.28,No
+2733-WXYZ13,Male,0,Yes,No,8,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,98.65,789.2,No
+7986-WXYZ71,Female,0,No,Yes,31,No,No phone service,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),91.82,2846.42,Yes
+4735-EFGH18,Male,0,Yes,No,10,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,One year,No,Electronic check,101.87,1018.7,No
+9434-EFGH49,Female,0,Yes,No,56,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,104.95,5877.2,Yes
+5324-IJKL33,Female,0,Yes,Yes,70,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,No,Two year,No,Mailed check,104.67,7326.9,No
+6342-WXYZ75,Female,0,No,No,20,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),47.24,944.8,Yes
+9659-IJKL84,Male,1,No,Yes,5,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),99.95,499.75,Yes
+9195-EFGH15,Female,1,Yes,No,23,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Two year,No,Electronic check,109.32,2514.36,No
+1117-ABCD60,Male,0,No,No,9,Yes,No,DSL,Yes,No,No,Yes,No,Yes,Two year,No,Bank transfer (automatic),79.1,711.9,No
+6560-WXYZ88,Male,0,No,Yes,58,No,No phone service,DSL,No,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,80.05,4642.9,No
+7316-IJKL14,Male,0,Yes,Yes,59,Yes,No,DSL,No,Yes,Yes,No,No,No,Two year,Yes,Credit card (automatic),68.67,4051.53,No
+7469-WXYZ77,Male,1,Yes,No,54,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),92.49,4994.46,No
+9915-ABCD29,Female,1,Yes,Yes,46,Yes,No,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Mailed check,68.74,3162.04,Yes
+5208-IJKL56,Female,0,No,Yes,22,Yes,No,DSL,Yes,No,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),88.83,1954.26,Yes
+3048-WXYZ23,Female,0,Yes,No,64,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic),87.28,5585.92,No
+2828-WXYZ20,Female,0,No,No,8,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),83.96,671.68,No
+7988-EFGH12,Female,0,Yes,No,20,Yes,No,DSL,No,Yes,Yes,Yes,No,No,One year,Yes,Bank transfer (automatic),73.42,1468.4,No
+4744-WXYZ59,Female,0,No,Yes,51,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),88.09,4492.59,No
+1009-ABCD32,Female,0,Yes,Yes,39,No,No phone service,Fiber optic,Yes,Yes,No,Yes,No,No,One year,No,Bank transfer (automatic),87.27,3403.53,No
+3219-WXYZ22,Male,0,No,Yes,37,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),88.05,3257.85,No
+6287-WXYZ93,Male,0,No,Yes,50,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,One year,Yes,Credit card (automatic),105.53,5276.5,Yes
+9512-EFGH82,Female,0,No,No,34,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),108.74,3697.16,No
+3832-ABCD84,Male,1,No,No,33,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,One year,No,Bank transfer (automatic),112.21,3702.93,No
+4490-WXYZ58,Female,0,Yes,Yes,31,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,Yes,Two year,No,Electronic check,113.27,3511.37,No
+2604-WXYZ69,Female,0,No,No,54,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,46.3,2500.2,No
+1235-WXYZ87,Male,0,Yes,No,44,No,No phone service,DSL,No,No,No,No,Yes,No,Month-to-month,No,Electronic check,61.6,2710.4,No
+2908-IJKL84,Female,0,Yes,No,34,No,No phone service,DSL,No,No,No,Yes,No,Yes,One year,No,Mailed check,67.34,2289.56,No
+6256-WXYZ85,Female,0,No,No,71,Yes,Yes,DSL,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Mailed check,103.97,7381.87,No
+9162-EFGH10,Male,0,Yes,No,62,Yes,No,DSL,Yes,Yes,Yes,No,No,Yes,Two year,Yes,Credit card (automatic),84.33,5228.46,No
+6415-IJKL31,Male,0,No,Yes,23,Yes,No,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),76.66,1763.18,Yes
+6951-ABCD81,Male,0,No,Yes,46,Yes,Yes,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),88.19,4056.74,No
+7413-IJKL39,Male,0,Yes,No,56,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,No,One year,Yes,Electronic check,104.32,5841.92,No
+5820-ABCD14,Male,0,No,Yes,7,Yes,No,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),87.14,609.98,Yes
+3898-EFGH87,Female,0,Yes,No,61,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic),95.13,5802.93,No
+8577-WXYZ13,Female,0,Yes,No,3,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),98.16,294.48,Yes
+1600-ABCD51,Female,0,Yes,No,38,Yes,No,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,77.8,2956.4,Yes
+3136-WXYZ49,Female,0,No,No,34,Yes,Yes,DSL,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,101.71,3458.14,No
+7943-EFGH47,Male,0,No,No,44,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),117.32,5162.08,No
+6984-EFGH72,Female,0,No,No,30,No,No phone service,DSL,Yes,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),58.12,1743.6,No
+3190-ABCD34,Male,0,No,No,17,Yes,No,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),82.83,1408.11,Yes
+3192-ABCD75,Male,0,Yes,Yes,59,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),121.82,7187.38,No
+2997-ABCD60,Male,0,Yes,No,10,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),44.4,444.0,No
+2970-WXYZ15,Male,0,No,Yes,18,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),129.84,2337.12,Yes
+2202-IJKL51,Male,0,No,No,45,Yes,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,No,Credit card (automatic),70.69,3181.05,No
+6567-IJKL24,Female,1,Yes,No,59,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),42.03,2479.77,Yes
+6742-ABCD42,Male,0,Yes,No,62,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,No,Electronic check,102.93,6381.66,No
+9669-EFGH36,Female,0,No,No,59,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,106.94,6309.46,No
+1419-ABCD47,Male,0,No,No,49,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,34.25,1678.25,No
+2120-ABCD36,Female,0,Yes,No,63,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,One year,No,Electronic check,91.79,5782.77,Yes
+1950-ABCD77,Male,0,Yes,Yes,32,Yes,Yes,DSL,No,Yes,Yes,No,No,No,Month-to-month,No,Electronic check,80.82,2586.24,Yes
+3645-WXYZ19,Male,0,No,No,10,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,No,Two year,No,Electronic check,108.82,1088.2,Yes
+5612-EFGH83,Female,1,No,No,11,No,No phone service,Fiber optic,No,No,Yes,Yes,Yes,No,One year,Yes,Bank transfer (automatic),94.15,1035.65,No
+7028-EFGH56,Female,0,Yes,No,70,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check,102.76,7193.2,Yes
+7371-ABCD97,Male,0,No,No,62,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,83.77,5193.74,Yes
+8863-EFGH38,Female,0,Yes,Yes,47,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),31.6,1485.2,No
+4719-ABCD38,Male,0,Yes,No,34,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),43.3,1472.2,No
+3371-IJKL54,Male,0,No,No,17,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),23.77,404.09,No
+5225-EFGH45,Female,0,No,No,54,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),41.08,2218.32,Yes
+1793-EFGH36,Female,0,Yes,Yes,40,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,40.38,1615.2,No
+3116-IJKL20,Female,0,No,No,19,Yes,No,DSL,Yes,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,67.08,1274.52,No
+7166-EFGH55,Male,1,No,No,67,Yes,No,DSL,Yes,No,No,Yes,No,No,Month-to-month,Yes,Electronic check,67.86,4546.62,No
+9554-IJKL22,Female,1,No,Yes,53,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,No,Electronic check,121.13,6419.89,No
+8783-WXYZ91,Male,0,No,No,64,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,40.66,2602.24,No
+1984-ABCD69,Male,0,No,No,47,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),102.56,4820.32,Yes
+4531-IJKL77,Male,1,No,No,6,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Electronic check,101.64,609.84,Yes
+4876-IJKL40,Male,1,Yes,No,16,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,One year,No,Electronic check,94.14,1506.24,No
+7024-WXYZ60,Male,0,Yes,No,72,Yes,No,DSL,Yes,Yes,No,Yes,No,Yes,Two year,Yes,Electronic check,83.68,6024.96,No
+8196-WXYZ49,Female,0,Yes,No,18,Yes,No,Fiber optic,No,No,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),86.71,1560.78,No
+4368-WXYZ20,Male,0,No,No,52,Yes,No,DSL,No,No,No,No,No,Yes,Month-to-month,No,Mailed check,67.25,3497.0,No
+2792-WXYZ30,Male,0,No,Yes,48,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,No,Mailed check,92.4,4435.2,Yes
+4417-WXYZ45,Male,1,Yes,Yes,43,Yes,No,DSL,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check,95.75,4117.25,No
+4030-ABCD10,Male,0,Yes,No,39,Yes,No,DSL,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,80.61,3143.79,No
+2854-WXYZ64,Female,1,No,No,49,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,Two year,No,Electronic check,102.69,5031.81,Yes
+7514-IJKL24,Female,0,Yes,Yes,12,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Two year,Yes,Mailed check,102.58,1230.96,No
+3708-EFGH82,Male,1,No,No,10,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,No,Electronic check,96.71,967.1,Yes
+9393-IJKL66,Female,0,Yes,No,71,Yes,No,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),84.49,5998.79,Yes
+5212-WXYZ50,Male,1,No,Yes,55,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Mailed check,23.91,1315.05,Yes
+8970-EFGH34,Male,0,No,No,1,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),101.23,101.23,Yes
+2625-EFGH47,Female,0,Yes,Yes,49,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,119.9,5875.1,No
+9577-EFGH91,Male,0,Yes,No,36,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Mailed check,113.19,4074.84,Yes
+9666-WXYZ26,Female,1,Yes,No,21,Yes,Yes,DSL,No,Yes,Yes,No,No,No,Month-to-month,No,Electronic check,80.44,1689.24,Yes
+7783-EFGH68,Male,0,No,No,37,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,43.21,1598.77,No
+5971-EFGH60,Male,1,No,Yes,24,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,Yes,Two year,No,Mailed check,105.72,2537.28,No
+2205-IJKL34,Male,1,Yes,No,55,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Two year,Yes,Mailed check,112.21,6171.55,No
+2990-IJKL79,Female,0,No,No,25,Yes,No,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),80.5,2012.5,Yes
+4572-IJKL42,Female,0,No,No,7,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),32.86,230.02,No
+7320-ABCD72,Male,0,Yes,Yes,71,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),127.83,9075.93,Yes
+5757-WXYZ37,Male,0,Yes,No,71,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,96.84,6875.64,No
+6588-ABCD80,Male,0,No,No,24,Yes,No,DSL,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Bank transfer (automatic),85.54,2052.96,No
+5944-IJKL58,Female,0,No,No,11,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,30.73,338.03,Yes
+5243-WXYZ95,Female,0,No,No,12,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),91.89,1102.68,Yes
+6182-ABCD58,Female,0,No,No,35,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,No,Mailed check,108.26,3789.1,Yes
+5422-ABCD22,Male,0,No,No,63,Yes,No,Fiber optic,No,Yes,No,No,No,No,Two year,Yes,Electronic check,86.14,5426.82,No
+3482-EFGH65,Female,0,Yes,Yes,68,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic),85.52,5815.36,Yes
+9914-WXYZ41,Female,1,No,No,57,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),110.99,6326.43,No
+3717-ABCD58,Male,0,No,Yes,13,Yes,Yes,DSL,No,No,No,Yes,Yes,No,Month-to-month,No,Mailed check,92.02,1196.26,Yes
+5524-ABCD39,Female,1,No,No,23,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Two year,No,Electronic check,123.68,2844.64,No
+8311-IJKL28,Male,0,Yes,Yes,39,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,31.71,1236.69,No
+3065-ABCD87,Male,0,Yes,No,12,Yes,No,DSL,Yes,Yes,No,No,Yes,No,Two year,Yes,Credit card (automatic),83.32,999.84,No
+6490-EFGH75,Male,0,Yes,Yes,34,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),113.53,3860.02,No
+7645-IJKL47,Female,0,Yes,No,71,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Credit card (automatic),86.72,6157.12,Yes
+5926-IJKL10,Female,0,Yes,No,31,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,No,Electronic check,94.86,2940.66,Yes
+4335-ABCD64,Male,0,No,Yes,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,32.34,2005.08,No
+9038-EFGH41,Male,0,No,Yes,13,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic),122.74,1595.62,Yes
+5873-WXYZ92,Male,0,Yes,Yes,31,Yes,No,DSL,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Mailed check,92.85,2878.35,No
+7305-IJKL96,Female,0,No,No,2,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,42.28,84.56,No
+1054-IJKL41,Male,0,Yes,No,15,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),126.93,1903.95,Yes
+4462-ABCD17,Male,0,Yes,No,57,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),45.9,2616.3,No
+1832-ABCD76,Male,0,Yes,Yes,34,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Two year,No,Bank transfer (automatic),112.41,3821.94,No
+9519-WXYZ76,Male,0,No,No,68,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),43.19,2936.92,No
+8218-ABCD17,Male,0,Yes,No,29,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),61.05,1770.45,No
+8970-IJKL97,Male,0,Yes,No,66,Yes,Yes,DSL,Yes,No,Yes,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),97.17,6413.22,No
+3538-IJKL77,Female,1,Yes,No,16,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,43.0,688.0,No
+6619-ABCD63,Female,0,No,Yes,39,Yes,No,DSL,No,No,No,No,No,No,One year,No,Mailed check,56.66,2209.74,No
+7612-WXYZ64,Female,0,Yes,Yes,37,Yes,Yes,DSL,No,No,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),86.48,3199.76,No
+1943-WXYZ16,Female,0,No,Yes,21,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,No,Credit card (automatic),113.15,2376.15,No
+5425-EFGH42,Female,0,No,Yes,44,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,30.93,1360.92,No
+3198-ABCD28,Female,0,No,Yes,19,Yes,No,DSL,No,Yes,No,Yes,No,No,Month-to-month,No,Mailed check,68.58,1303.02,Yes
+4695-ABCD28,Female,0,No,Yes,71,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,25.21,1789.91,No
+2308-IJKL91,Female,0,Yes,No,8,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,Two year,Yes,Electronic check,95.97,767.76,No
+9705-ABCD56,Male,0,Yes,No,66,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,102.91,6792.06,No
+7852-IJKL20,Male,0,No,No,41,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),31.6,1295.6,No
+5841-EFGH11,Female,0,Yes,No,70,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,Two year,Yes,Electronic check,85.99,6019.3,No
+5566-EFGH21,Male,0,No,No,61,Yes,No,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),80.61,4917.21,Yes
+2555-ABCD46,Male,0,No,Yes,26,No,No phone service,DSL,No,No,No,No,No,Yes,Two year,No,Credit card (automatic),56.2,1461.2,No
+2279-WXYZ18,Female,0,No,No,71,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),117.12,8315.52,Yes
+8083-EFGH95,Female,0,No,Yes,70,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,96.72,6770.4,No
+2387-IJKL90,Male,0,No,No,29,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),25.67,744.43,Yes
+3679-EFGH96,Male,0,No,No,66,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Mailed check,91.71,6052.86,Yes
+5223-IJKL90,Male,0,Yes,No,19,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,114.63,2177.97,No
+4186-ABCD23,Female,0,No,Yes,68,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Mailed check,128.31,8725.08,Yes
+3599-WXYZ34,Female,0,Yes,Yes,58,No,No phone service,DSL,Yes,Yes,No,No,Yes,Yes,Two year,No,Bank transfer (automatic),75.99,4407.42,No
+8368-WXYZ31,Female,0,Yes,No,70,Yes,Yes,DSL,No,No,No,No,Yes,No,Two year,No,Electronic check,81.45,5701.5,No
+3541-IJKL35,Female,0,No,Yes,57,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),43.06,2454.42,Yes
+9633-ABCD96,Female,0,Yes,No,37,Yes,No,DSL,Yes,No,No,No,Yes,Yes,Two year,Yes,Credit card (automatic),87.66,3243.42,No
+9996-EFGH79,Female,0,Yes,No,61,Yes,Yes,DSL,Yes,No,No,No,No,Yes,One year,No,Bank transfer (automatic),88.06,5371.66,No
+6475-ABCD47,Male,0,Yes,No,30,Yes,No,Fiber optic,No,Yes,No,No,No,No,One year,Yes,Bank transfer (automatic),84.08,2522.4,No
+8184-ABCD34,Male,1,No,No,71,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Two year,No,Mailed check,108.02,7669.42,No
+8141-WXYZ85,Female,0,No,No,25,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),25.8,645.0,No
+2622-ABCD95,Male,0,No,Yes,65,Yes,No,DSL,Yes,No,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,84.39,5485.35,Yes
+3074-ABCD40,Female,1,Yes,No,6,Yes,No,DSL,Yes,Yes,No,No,No,No,One year,Yes,Credit card (automatic),70.49,422.94,No
+1645-EFGH49,Female,1,No,No,18,Yes,No,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,No,Electronic check,77.88,1401.84,No
+9801-IJKL62,Female,1,No,No,10,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Electronic check,121.58,1215.8,Yes
+9646-WXYZ54,Male,0,Yes,Yes,11,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,One year,Yes,Mailed check,110.14,1211.54,No
+3969-ABCD71,Male,0,Yes,No,65,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,No,Electronic check,80.9,5258.5,Yes
+3681-WXYZ73,Male,0,Yes,No,65,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,31.43,2042.95,No
+5225-IJKL63,Female,0,No,No,52,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,41.55,2160.6,Yes
+2386-ABCD60,Male,0,No,No,67,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,One year,No,Credit card (automatic),89.14,5972.38,No
+5788-IJKL35,Female,0,No,Yes,31,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,No,Mailed check,116.29,3604.99,Yes
+5124-ABCD20,Male,0,Yes,No,17,Yes,Yes,Fiber optic,No,No,No,No,No,No,One year,No,Mailed check,97.82,1662.94,Yes
+6415-EFGH45,Male,0,No,No,55,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,31.85,1751.75,Yes
+9378-EFGH63,Female,1,No,No,36,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,31.72,1141.92,Yes
+5150-EFGH33,Male,0,No,No,26,Yes,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Mailed check,66.49,1728.74,No
+5853-WXYZ78,Male,0,No,Yes,53,Yes,Yes,Fiber optic,No,No,Yes,No,No,No,One year,Yes,Bank transfer (automatic),98.46,5218.38,No
+8479-ABCD45,Female,0,Yes,No,17,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,90.43,1537.31,Yes
+9942-IJKL92,Male,0,Yes,No,25,Yes,No,DSL,Yes,No,Yes,Yes,Yes,No,Two year,No,Electronic check,87.19,2179.75,No
+2762-IJKL90,Female,0,No,No,2,No,No phone service,DSL,Yes,No,No,No,Yes,Yes,Two year,Yes,Mailed check,79.53,159.06,No
+8101-EFGH82,Male,0,No,No,5,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,No,Mailed check,107.64,538.2,No
+1153-WXYZ82,Male,1,No,No,4,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,Two year,No,Mailed check,110.88,443.52,No
+3343-ABCD10,Male,0,Yes,No,36,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),74.76,2691.36,No
+2240-ABCD52,Male,0,No,Yes,6,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,103.57,621.42,Yes
+2639-WXYZ34,Male,0,Yes,No,21,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,One year,No,Mailed check,100.52,2110.92,No
+8970-EFGH53,Female,0,Yes,No,26,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,No,One year,No,Bank transfer (automatic),110.47,2872.22,No
+4549-WXYZ21,Male,0,No,No,55,Yes,Yes,DSL,No,No,No,No,No,Yes,Two year,No,Electronic check,89.74,4935.7,No
+3322-ABCD53,Female,0,No,No,39,Yes,No,DSL,No,No,No,No,No,Yes,One year,Yes,Bank transfer (automatic),73.29,2858.31,No
+5090-ABCD70,Male,0,Yes,No,33,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,Yes,Mailed check,116.32,3838.56,No
+6136-WXYZ66,Female,0,Yes,No,14,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,99.22,1389.08,No
+8982-IJKL71,Female,0,Yes,No,56,Yes,No,Fiber optic,Yes,No,No,No,No,No,Two year,Yes,Credit card (automatic),84.51,4732.56,No
+9407-EFGH17,Male,0,Yes,Yes,21,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Electronic check,113.72,2388.12,No
+3708-ABCD96,Female,0,No,No,46,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,One year,No,Credit card (automatic),104.61,4812.06,No
+6604-WXYZ89,Male,0,No,Yes,16,Yes,Yes,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check,88.35,1413.6,No
+9901-IJKL34,Female,0,Yes,No,16,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,Two year,Yes,Bank transfer (automatic),101.59,1625.44,No
+7609-ABCD21,Female,0,No,Yes,29,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),120.59,3497.11,No
+4993-ABCD35,Male,0,No,No,8,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,No,Credit card (automatic),69.58,556.64,Yes
+9238-IJKL19,Female,0,No,No,3,No,No phone service,Fiber optic,Yes,Yes,No,No,No,No,One year,Yes,Bank transfer (automatic),76.48,229.44,No
+5806-ABCD32,Female,0,Yes,No,19,Yes,Yes,DSL,No,Yes,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),92.46,1756.74,No
+6913-ABCD95,Male,1,No,No,66,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Two year,Yes,Mailed check,96.36,6359.76,No
+1390-WXYZ88,Female,1,Yes,No,22,Yes,Yes,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,No,Mailed check,91.88,2021.36,No
+9820-EFGH18,Male,0,Yes,Yes,46,No,No phone service,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,91.71,4218.66,No
+9007-WXYZ68,Female,0,Yes,No,13,Yes,Yes,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,108.7,1413.1,Yes
+2500-WXYZ48,Female,0,No,No,33,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),19.2,633.6,No
+4042-WXYZ68,Male,0,Yes,Yes,5,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,111.55,557.75,Yes
+4561-EFGH26,Female,0,Yes,No,27,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,Yes,Electronic check,125.04,3376.08,No
+8693-EFGH33,Female,0,Yes,No,24,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,Yes,Credit card (automatic),122.27,2934.48,No
+8138-IJKL69,Female,0,No,No,67,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,29.79,1995.93,No
+8980-WXYZ12,Female,1,No,Yes,63,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,92.87,5850.81,Yes
+3983-WXYZ64,Male,0,Yes,No,48,Yes,No,DSL,Yes,No,Yes,No,No,Yes,Two year,No,Bank transfer (automatic),78.63,3774.24,No
+8126-IJKL48,Female,0,No,Yes,63,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),33.59,2116.17,No
+8694-IJKL13,Male,0,No,Yes,12,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),94.68,1136.16,Yes
+6468-WXYZ34,Male,0,No,No,28,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,27.13,759.64,Yes
+8564-WXYZ42,Female,0,Yes,No,44,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,34.35,1511.4,Yes
+9684-WXYZ75,Male,1,No,No,43,Yes,No,DSL,Yes,No,No,Yes,No,Yes,Two year,Yes,Bank transfer (automatic),82.97,3567.71,No
+9502-EFGH51,Female,0,No,Yes,17,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,Yes,Mailed check,85.56,1454.52,Yes
+1545-WXYZ22,Male,0,No,No,40,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),94.99,3799.6,No
+4810-EFGH48,Female,0,Yes,No,49,Yes,Yes,DSL,Yes,No,Yes,No,Yes,No,One year,Yes,Credit card (automatic),96.95,4750.55,No
+3032-ABCD71,Male,1,No,No,57,Yes,No,DSL,No,No,No,No,No,Yes,One year,Yes,Mailed check,66.6,3796.2,No
+9436-IJKL66,Male,0,No,No,64,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,Two year,No,Mailed check,122.37,7831.68,No
+1271-IJKL19,Female,0,No,Yes,57,Yes,Yes,DSL,Yes,Yes,No,Yes,No,Yes,One year,No,Electronic check,101.92,5809.44,No
+8069-ABCD93,Male,0,Yes,No,70,Yes,Yes,DSL,No,Yes,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),92.8,6496.0,Yes
+4760-EFGH54,Male,0,Yes,No,43,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Two year,No,Electronic check,102.39,4402.77,Yes
+2165-IJKL39,Female,0,No,Yes,23,Yes,No,DSL,Yes,No,Yes,No,No,No,Month-to-month,No,Mailed check,67.57,1554.11,Yes
+3033-IJKL27,Female,0,No,Yes,27,Yes,Yes,DSL,No,Yes,No,Yes,No,No,One year,Yes,Credit card (automatic),83.07,2242.89,No
+5388-ABCD57,Male,0,Yes,Yes,58,Yes,Yes,DSL,No,Yes,Yes,No,Yes,No,One year,Yes,Mailed check,95.98,5566.84,Yes
+9896-ABCD88,Male,0,No,Yes,37,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,116.72,4318.64,No
+3632-EFGH58,Male,1,Yes,No,6,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Two year,No,Bank transfer (automatic),106.04,636.24,Yes
+9056-IJKL77,Male,0,No,No,65,Yes,No,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,No,Electronic check,81.79,5316.35,Yes
+2828-ABCD52,Male,0,No,Yes,6,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),32.79,196.74,Yes
+5805-EFGH65,Male,0,No,Yes,50,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,Two year,No,Bank transfer (automatic),105.01,5250.5,No
+8486-WXYZ97,Female,0,No,No,22,Yes,No,DSL,Yes,No,No,No,No,No,One year,No,Electronic check,63.64,1400.08,No
+9202-WXYZ86,Female,1,Yes,No,25,Yes,Yes,DSL,No,No,Yes,Yes,Yes,No,One year,No,Credit card (automatic),94.32,2358.0,No
+8878-IJKL13,Male,0,No,No,72,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,No,Electronic check,98.88,7119.36,Yes
+6690-IJKL29,Male,0,Yes,No,51,Yes,No,Fiber optic,Yes,No,No,Yes,No,No,Two year,No,Credit card (automatic),94.6,4824.6,No
+6429-ABCD83,Female,0,No,No,48,No,No phone service,DSL,No,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,67.68,3248.64,No
+8274-WXYZ66,Female,0,No,Yes,70,Yes,Yes,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,77.08,5395.6,No
+3265-ABCD12,Male,0,No,Yes,65,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,28.84,1874.6,No
+4845-ABCD14,Male,0,Yes,No,60,Yes,Yes,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,85.44,5126.4,No
+9245-EFGH96,Female,0,No,No,46,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),131.13,6031.98,No
+3736-ABCD29,Female,1,Yes,No,36,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),44.68,1608.48,No
+2913-ABCD70,Female,0,Yes,No,58,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Credit card (automatic),108.1,6269.8,No
+8657-EFGH59,Female,0,No,No,38,No,No phone service,DSL,Yes,No,Yes,No,Yes,No,Month-to-month,No,Electronic check,72.68,2761.84,No
+8312-IJKL12,Female,0,Yes,Yes,11,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,One year,Yes,Mailed check,95.05,1045.55,Yes
+8906-WXYZ22,Female,0,No,No,12,Yes,No,DSL,Yes,No,Yes,Yes,No,No,Two year,Yes,Bank transfer (automatic),78.54,942.48,No
+8287-ABCD98,Male,0,Yes,Yes,42,Yes,No,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Mailed check,87.51,3675.42,Yes
+5675-WXYZ20,Female,0,Yes,Yes,39,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),107.79,4203.81,No
+2640-IJKL76,Male,0,No,No,71,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),49.56,3518.76,No
+2218-ABCD85,Male,0,No,No,11,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,27.66,304.26,No
+1954-WXYZ97,Female,0,Yes,No,36,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),42.68,1536.48,Yes
+8291-EFGH47,Male,1,No,No,52,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),33.89,1762.28,Yes
+6370-ABCD57,Female,0,No,Yes,31,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,One year,Yes,Bank transfer (automatic),112.72,3494.32,Yes
+9228-IJKL57,Male,0,No,Yes,33,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,Yes,Two year,No,Electronic check,124.27,4100.91,No
+4020-IJKL78,Female,0,Yes,No,13,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,100.63,1308.19,No
+6068-ABCD49,Male,0,No,No,18,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Mailed check,116.28,2093.04,No
+1317-ABCD67,Male,0,No,No,41,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,41.45,1699.45,No
+2591-IJKL49,Female,0,No,No,58,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,Two year,Yes,Electronic check,105.04,6092.32,No
+4930-ABCD42,Female,0,Yes,No,56,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),41.56,2327.36,Yes
+5311-EFGH89,Male,0,No,No,24,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),16.28,390.72,Yes
+4239-IJKL68,Male,0,No,Yes,31,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,25.12,778.72,Yes
+2704-ABCD54,Female,0,No,No,55,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,31.3,1721.5,No
+5286-EFGH47,Male,0,Yes,No,10,Yes,Yes,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,No,Credit card (automatic),93.59,935.9,No
+5795-EFGH14,Female,0,No,Yes,60,Yes,Yes,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,86.05,5163.0,No
+1556-WXYZ40,Male,0,No,No,2,Yes,No,DSL,No,Yes,Yes,Yes,Yes,No,Two year,Yes,Credit card (automatic),83.23,166.46,No
+8561-IJKL62,Female,0,Yes,No,15,Yes,Yes,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),101.69,1525.35,Yes
+4741-EFGH40,Male,0,Yes,No,3,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Two year,No,Bank transfer (automatic),99.42,298.26,No
+3403-WXYZ87,Female,0,No,Yes,43,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),28.2,1212.6,Yes
+9780-ABCD21,Female,0,Yes,No,31,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),28.34,878.54,No
+1294-WXYZ22,Female,0,No,Yes,70,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,93.4,6538.0,Yes
+2136-ABCD26,Female,0,No,No,67,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,91.48,6129.16,Yes
+8009-IJKL73,Male,0,No,Yes,56,No,No phone service,DSL,Yes,No,No,No,No,Yes,One year,No,Electronic check,67.1,3757.6,No
+2007-WXYZ92,Female,0,Yes,Yes,63,Yes,No,DSL,Yes,No,No,No,Yes,Yes,One year,Yes,Electronic check,86.36,5440.68,No
+6352-IJKL72,Male,0,Yes,No,15,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),94.46,1416.9,No
+2435-IJKL88,Female,0,No,No,10,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,107.07,1070.7,Yes
+6084-WXYZ77,Female,0,Yes,Yes,38,Yes,Yes,DSL,No,Yes,No,Yes,Yes,No,One year,Yes,Credit card (automatic),99.89,3795.82,No
+8059-IJKL77,Female,0,No,Yes,47,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,Two year,Yes,Mailed check,103.31,4855.57,No
+2040-IJKL31,Female,0,Yes,No,57,Yes,Yes,DSL,No,No,No,Yes,Yes,No,One year,Yes,Mailed check,90.89,5180.73,No
+9073-WXYZ74,Female,1,Yes,No,50,Yes,No,Fiber optic,No,No,No,No,No,Yes,Two year,Yes,Credit card (automatic),91.62,4581.0,Yes
+9213-WXYZ91,Female,0,Yes,No,71,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,121.49,8625.79,No
+3353-WXYZ73,Male,0,No,Yes,15,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),110.58,1658.7,No
+1686-ABCD85,Female,0,No,No,18,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),77.18,1389.24,Yes
+9954-EFGH61,Male,0,Yes,Yes,2,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,34.61,69.22,No
+3428-IJKL16,Male,0,Yes,Yes,43,Yes,No,DSL,Yes,No,Yes,Yes,No,Yes,Two year,Yes,Mailed check,85.34,3669.62,No
+9220-EFGH42,Female,0,Yes,No,26,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Two year,No,Mailed check,118.78,3088.28,No
+8813-EFGH88,Female,0,No,No,71,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),107.62,7641.02,No
+4356-IJKL90,Male,0,Yes,No,38,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),130.25,4949.5,Yes
+8266-ABCD48,Male,0,No,No,42,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,40.13,1685.46,No
+4342-EFGH38,Male,1,No,No,5,No,No phone service,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),87.36,436.8,Yes
+2098-IJKL41,Female,0,No,No,11,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Two year,Yes,Electronic check,107.32,1180.52,No
+4155-WXYZ84,Male,1,Yes,No,65,Yes,Yes,DSL,No,Yes,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),81.65,5307.25,No
+6658-EFGH90,Male,0,No,Yes,34,No,No phone service,Fiber optic,Yes,Yes,No,No,No,Yes,Two year,Yes,Credit card (automatic),94.57,3215.38,No
+1988-ABCD56,Male,0,Yes,Yes,1,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),112.24,112.24,Yes
+5179-WXYZ28,Male,0,Yes,No,2,Yes,No,DSL,No,No,No,Yes,No,No,Two year,Yes,Bank transfer (automatic),64.58,129.16,No
+6626-ABCD67,Female,0,No,No,20,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Two year,Yes,Mailed check,106.15,2123.0,No
+1933-EFGH43,Female,1,No,Yes,61,Yes,Yes,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Credit card (automatic),101.03,6162.83,No
+2980-EFGH73,Male,1,Yes,No,21,No,No phone service,DSL,Yes,No,No,No,No,No,Month-to-month,Yes,Mailed check,53.75,1128.75,No
+4056-ABCD33,Male,1,Yes,Yes,68,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,No,Bank transfer (automatic),98.53,6700.04,No
+6390-IJKL89,Female,0,No,No,12,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,108.27,1299.24,Yes
+4610-IJKL69,Female,0,Yes,Yes,22,Yes,No,DSL,No,Yes,Yes,No,No,Yes,One year,No,Credit card (automatic),75.1,1652.2,No
+7573-ABCD26,Female,0,No,No,20,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,One year,Yes,Bank transfer (automatic),102.98,2059.6,No
+4676-ABCD17,Female,1,No,No,1,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),105.71,105.71,Yes
+9782-EFGH55,Male,0,Yes,Yes,30,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Two year,Yes,Electronic check,114.86,3445.8,No
+4633-IJKL80,Male,0,Yes,No,24,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),95.89,2301.36,No
+1959-IJKL62,Female,0,Yes,No,14,Yes,No,DSL,Yes,Yes,No,Yes,No,Yes,Two year,No,Bank transfer (automatic),80.55,1127.7,No
+6655-IJKL12,Female,0,No,No,36,No,No phone service,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),85.51,3078.36,Yes
+8725-EFGH34,Female,1,No,No,69,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,48.83,3369.27,No
+2875-IJKL18,Female,0,Yes,No,24,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,98.41,2361.84,Yes
+6797-IJKL69,Male,0,No,Yes,60,Yes,Yes,DSL,No,No,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,88.46,5307.6,No
+6109-ABCD11,Male,0,No,No,55,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,121.18,6664.9,Yes
+6463-IJKL20,Male,0,Yes,Yes,24,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,44.9,1077.6,No
+4788-ABCD81,Female,0,No,Yes,24,No,No phone service,DSL,No,Yes,No,No,No,No,One year,No,Mailed check,59.67,1432.08,Yes
+9465-WXYZ73,Male,0,Yes,Yes,54,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,34.5,1863.0,No
+2389-EFGH47,Male,0,Yes,No,26,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,49.84,1295.84,Yes
+7154-ABCD98,Male,1,Yes,No,66,Yes,Yes,DSL,No,No,No,No,Yes,Yes,One year,Yes,Electronic check,98.66,6511.56,No
+3043-WXYZ50,Female,0,Yes,Yes,38,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),49.1,1865.8,No
+1778-WXYZ60,Female,0,Yes,Yes,65,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,No,Mailed check,92.17,5991.05,Yes
+7731-ABCD55,Female,1,Yes,No,51,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,33.31,1698.81,No
+6791-EFGH89,Female,0,No,Yes,35,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,No,Mailed check,112.09,3923.15,Yes
+3720-WXYZ49,Female,0,No,Yes,43,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),114.63,4929.09,No
+7047-WXYZ11,Female,0,No,Yes,29,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,Month-to-month,No,Credit card (automatic),90.71,2630.59,No
+7368-ABCD86,Female,0,Yes,No,37,No,No phone service,Fiber optic,Yes,No,No,No,Yes,No,One year,Yes,Electronic check,80.85,2991.45,No
+2949-ABCD86,Male,0,Yes,No,58,Yes,No,DSL,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,85.97,4986.26,No
+8833-WXYZ75,Female,1,Yes,No,54,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,No,Credit card (automatic),111.87,6040.98,Yes
+8014-WXYZ55,Female,0,No,No,39,Yes,No,DSL,No,Yes,Yes,No,No,No,Two year,Yes,Mailed check,67.2,2620.8,No
+4041-WXYZ53,Male,0,No,No,42,Yes,No,DSL,No,No,No,Yes,Yes,Yes,One year,No,Electronic check,83.94,3525.48,No
+2895-EFGH70,Male,0,Yes,No,28,No,No phone service,DSL,No,No,Yes,No,No,No,One year,Yes,Electronic check,55.99,1567.72,Yes
+7082-EFGH15,Male,0,Yes,No,29,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,93.74,2718.46,No
+3056-WXYZ82,Male,0,No,No,43,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Credit card (automatic),108.75,4676.25,No
+1552-WXYZ85,Male,0,Yes,Yes,3,Yes,No,DSL,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,86.33,258.99,No
+6383-IJKL59,Male,0,Yes,Yes,10,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),104.41,1044.1,No
+4389-IJKL71,Female,0,No,No,59,Yes,No,DSL,No,No,Yes,No,No,No,Two year,No,Credit card (automatic),67.5,3982.5,Yes
+9442-EFGH16,Female,1,No,No,14,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),105.01,1470.14,No
+1458-IJKL89,Female,0,Yes,No,47,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,32.66,1535.02,No
+1899-WXYZ67,Female,0,Yes,No,42,Yes,No,DSL,No,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,72.4,3040.8,Yes
+1021-WXYZ12,Female,0,No,No,32,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,40.1,1283.2,No
+8294-ABCD69,Male,0,Yes,Yes,32,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,No,Two year,No,Mailed check,108.7,3478.4,No
+5109-EFGH91,Male,0,Yes,No,42,Yes,No,Fiber optic,No,No,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic),86.07,3614.94,Yes
+8179-EFGH21,Male,0,Yes,No,32,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,One year,No,Mailed check,109.53,3504.96,No
+2560-ABCD28,Female,0,Yes,No,26,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),32.78,852.28,No
+4638-WXYZ54,Male,0,Yes,No,1,Yes,Yes,DSL,Yes,No,Yes,No,No,Yes,Two year,Yes,Mailed check,94.25,94.25,No
+2927-ABCD62,Male,1,No,No,56,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),111.54,6246.24,Yes
+5790-IJKL60,Female,1,Yes,Yes,2,Yes,No,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Credit card (automatic),104.76,209.52,Yes
+8979-WXYZ79,Male,1,Yes,No,30,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,One year,No,Electronic check,107.42,3222.6,No
+8057-EFGH31,Female,0,No,Yes,71,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,47.18,3349.78,Yes
+5644-IJKL65,Female,0,No,No,52,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,81.43,4234.36,Yes
+3920-EFGH12,Male,0,No,No,9,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Month-to-month,No,Electronic check,93.29,839.61,No
+9946-EFGH70,Female,0,No,No,22,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,No,Mailed check,114.42,2517.24,Yes
+7236-WXYZ72,Female,0,Yes,No,34,Yes,Yes,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,No,Electronic check,101.92,3465.28,Yes
+1352-EFGH85,Male,0,No,No,49,Yes,No,DSL,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,84.5,4140.5,Yes
+8005-ABCD40,Male,0,Yes,No,1,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,No,Credit card (automatic),111.57,111.57,No
+1956-IJKL29,Female,0,No,No,53,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,30.59,1621.27,No
+4453-IJKL69,Female,0,No,No,40,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,Yes,Mailed check,106.64,4265.6,No
+7295-WXYZ58,Female,0,No,No,45,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,40.62,1827.9,Yes
+5703-ABCD45,Male,0,No,No,68,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,88.71,6032.28,No
+6631-IJKL75,Female,0,Yes,Yes,9,Yes,Yes,DSL,No,No,No,No,No,No,Month-to-month,No,Mailed check,71.85,646.65,Yes
+2394-WXYZ21,Female,0,No,No,22,Yes,Yes,DSL,Yes,No,No,Yes,Yes,No,Two year,No,Credit card (automatic),92.25,2029.5,No
+4714-ABCD27,Male,0,No,No,18,Yes,No,DSL,Yes,Yes,Yes,No,Yes,No,Month-to-month,No,Mailed check,86.61,1558.98,Yes
+3958-ABCD35,Male,0,No,Yes,43,Yes,No,Fiber optic,No,Yes,No,Yes,No,Yes,One year,Yes,Electronic check,99.69,4286.67,No
+4591-IJKL96,Female,0,Yes,Yes,39,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,No,Mailed check,74.99,2924.61,Yes
+1525-WXYZ11,Male,0,No,Yes,6,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,106.28,637.68,Yes
+1374-ABCD78,Male,0,Yes,No,48,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Two year,No,Electronic check,113.06,5426.88,No
+5648-WXYZ69,Female,0,Yes,No,7,Yes,Yes,DSL,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),106.17,743.19,No
+2646-WXYZ98,Female,1,Yes,No,69,Yes,Yes,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,No,Electronic check,86.35,5958.15,No
+4155-WXYZ79,Male,0,Yes,Yes,16,Yes,No,DSL,Yes,No,No,No,Yes,Yes,Two year,Yes,Mailed check,83.74,1339.84,No
+4216-EFGH98,Female,0,No,No,1,Yes,Yes,Fiber optic,No,No,No,No,No,Yes,One year,Yes,Bank transfer (automatic),108.1,108.1,Yes
+9219-WXYZ44,Male,0,Yes,Yes,37,Yes,Yes,DSL,Yes,No,No,No,No,No,Two year,Yes,Mailed check,80.68,2985.16,No
+5356-EFGH74,Female,1,No,No,37,Yes,No,DSL,No,No,Yes,Yes,Yes,No,One year,Yes,Electronic check,76.09,2815.33,No
+6543-IJKL65,Female,0,Yes,No,64,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),28.73,1838.72,No
+8062-EFGH40,Female,0,Yes,Yes,62,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,42.43,2630.66,No
+4466-WXYZ76,Female,0,Yes,No,72,No,No phone service,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),70.17,5052.24,Yes
+1629-WXYZ89,Female,1,Yes,Yes,61,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,Yes,Electronic check,123.43,7529.23,No
+6724-WXYZ85,Female,0,Yes,No,33,Yes,No,Fiber optic,No,Yes,No,No,Yes,No,One year,Yes,Mailed check,94.36,3113.88,Yes
+4432-ABCD14,Male,0,Yes,No,66,No,No phone service,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,89.33,5895.78,Yes
+6895-EFGH85,Male,0,No,No,30,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,114.05,3421.5,Yes
+7656-ABCD73,Male,0,Yes,Yes,20,Yes,No,DSL,No,Yes,No,Yes,No,No,Month-to-month,Yes,Electronic check,70.76,1415.2,Yes
+8029-IJKL37,Male,0,Yes,Yes,60,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,One year,Yes,Mailed check,125.66,7539.6,No
+4192-EFGH46,Female,0,Yes,No,24,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),82.62,1982.88,Yes
+3734-ABCD85,Male,0,No,Yes,4,Yes,No,DSL,No,No,No,Yes,No,Yes,Two year,Yes,Bank transfer (automatic),76.08,304.32,No
+4568-IJKL53,Female,0,No,No,37,Yes,Yes,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,95.76,3543.12,No
+3203-EFGH88,Male,0,No,No,4,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,One year,Yes,Bank transfer (automatic),88.97,355.88,Yes
+2925-IJKL70,Male,1,Yes,Yes,18,Yes,Yes,DSL,Yes,No,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic),94.91,1708.38,Yes
+2939-WXYZ87,Male,0,Yes,Yes,66,Yes,No,DSL,No,No,No,No,No,Yes,One year,Yes,Bank transfer (automatic),73.82,4872.12,No
+1968-EFGH46,Male,0,No,No,48,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,Yes,Yes,One year,Yes,Electronic check,132.5,6360.0,No
+1281-ABCD10,Male,0,Yes,No,33,Yes,No,DSL,No,No,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),85.37,2817.21,No
+7262-EFGH79,Female,0,Yes,No,58,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes,Two year,No,Electronic check,114.62,6647.96,Yes
+6178-ABCD42,Female,0,Yes,No,28,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,Two year,No,Mailed check,96.85,2711.8,No
+2229-IJKL29,Male,0,Yes,No,35,No,No phone service,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,68.06,2382.1,Yes
+3740-WXYZ97,Female,0,Yes,Yes,10,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,No,Credit card (automatic),92.74,927.4,Yes
+6370-EFGH98,Male,0,No,No,65,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,No,One year,Yes,Credit card (automatic),94.54,6145.1,No
+8473-ABCD66,Male,0,Yes,No,42,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),33.82,1420.44,No
+6342-IJKL52,Female,0,No,Yes,9,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,91.48,823.32,No
+4249-EFGH53,Male,0,Yes,Yes,60,Yes,Yes,DSL,No,Yes,Yes,No,Yes,Yes,One year,Yes,Credit card (automatic),105.08,6304.8,No
+7294-IJKL54,Male,1,Yes,Yes,15,No,No phone service,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,96.47,1447.05,Yes
+2969-WXYZ17,Male,0,No,Yes,57,Yes,Yes,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,110.17,6279.69,Yes
+9320-EFGH17,Male,1,Yes,No,69,Yes,No,DSL,No,No,No,No,No,No,Two year,Yes,Mailed check,63.89,4408.41,No
+7812-IJKL14,Male,0,No,No,22,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,49.9,1097.8,No
+2198-WXYZ74,Male,1,No,Yes,64,Yes,Yes,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),86.16,5514.24,No
+6238-WXYZ52,Male,0,Yes,No,41,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,41.3,1693.3,Yes
+7089-WXYZ91,Female,0,No,No,71,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),26.3,1867.3,No
+8705-IJKL56,Female,0,Yes,No,56,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Electronic check,116.81,6541.36,No
+1986-IJKL98,Male,0,No,No,23,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,28.73,660.79,No
+5909-IJKL42,Female,0,Yes,Yes,25,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),107.33,2683.25,No
+4072-EFGH40,Male,0,No,No,6,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Two year,Yes,Electronic check,84.05,504.3,Yes
+4124-IJKL78,Male,0,Yes,No,34,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),106.28,3613.52,No
+9125-IJKL75,Female,0,No,Yes,63,Yes,No,DSL,No,No,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),72.7,4580.1,Yes
+6105-IJKL79,Male,0,No,Yes,9,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Two year,Yes,Mailed check,110.48,994.32,No
+1574-ABCD42,Male,0,No,Yes,60,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),100.4,6024.0,No
+8848-ABCD57,Male,0,No,Yes,49,No,No phone service,Fiber optic,Yes,No,Yes,Yes,Yes,No,Month-to-month,Yes,Electronic check,90.88,4453.12,No
+7924-ABCD86,Female,0,No,No,51,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Credit card (automatic),64.11,3269.61,No
+4230-ABCD84,Female,0,No,No,60,No,No phone service,Fiber optic,No,Yes,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,95.46,5727.6,Yes
+4173-WXYZ13,Female,0,Yes,No,70,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,29.62,2073.4,No
+5114-WXYZ91,Male,0,Yes,No,37,No,No phone service,DSL,No,Yes,No,No,No,No,Two year,No,Electronic check,59.01,2183.37,No
+2000-EFGH92,Female,0,Yes,No,31,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,One year,Yes,Mailed check,99.07,3071.17,No
+2388-EFGH10,Male,0,Yes,No,41,No,No phone service,DSL,Yes,Yes,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),73.22,3002.02,No
+2367-WXYZ63,Female,0,Yes,No,62,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),108.75,6742.5,Yes
+1454-ABCD94,Female,0,No,Yes,58,Yes,No,DSL,No,No,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),77.17,4475.86,No
+4726-ABCD85,Male,0,Yes,No,14,No,No phone service,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Mailed check,98.95,1385.3,Yes
+5806-EFGH30,Male,0,No,No,36,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,No,Credit card (automatic),57.33,2063.88,Yes
+3875-ABCD98,Female,0,Yes,Yes,36,Yes,No,DSL,Yes,No,Yes,Yes,No,Yes,One year,Yes,Mailed check,83.43,3003.48,No
+2440-ABCD44,Female,1,Yes,No,8,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,25.71,205.68,No
+7059-WXYZ20,Female,0,No,No,26,No,No phone service,DSL,No,No,Yes,No,Yes,Yes,Two year,No,Bank transfer (automatic),73.32,1906.32,No
+8010-IJKL87,Female,0,No,No,36,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Mailed check,104.61,3765.96,Yes
+3989-ABCD12,Male,0,No,No,48,Yes,Yes,DSL,No,No,No,Yes,No,Yes,Two year,Yes,Credit card (automatic),94.55,4538.4,No
+7228-WXYZ81,Female,0,No,No,28,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,88.13,2467.64,No
+3863-WXYZ79,Female,0,Yes,No,68,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Mailed check,94.02,6393.36,No
+2177-ABCD21,Female,0,No,No,62,Yes,No,DSL,Yes,No,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),72.29,4481.98,No
+6252-WXYZ57,Male,0,Yes,No,51,Yes,No,DSL,Yes,No,Yes,No,No,No,One year,No,Credit card (automatic),66.91,3412.41,No
+9234-IJKL96,Male,1,Yes,No,42,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),120.19,5047.98,No
+6445-WXYZ52,Female,0,Yes,No,29,No,No phone service,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,No,Mailed check,106.73,3095.17,No
+9212-EFGH89,Male,1,Yes,No,10,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),100.44,1004.4,No
+6243-EFGH34,Female,0,Yes,No,39,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,One year,No,Mailed check,107.21,4181.19,No
+9906-EFGH24,Female,0,No,No,1,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,Yes,Two year,Yes,Mailed check,109.56,109.56,Yes
+1140-WXYZ28,Male,0,No,Yes,39,Yes,No,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),88.31,3444.09,No
+7012-IJKL61,Male,0,Yes,Yes,21,Yes,Yes,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),92.13,1934.73,Yes
+4610-ABCD37,Male,0,Yes,Yes,65,Yes,Yes,DSL,Yes,No,No,Yes,No,Yes,Two year,No,Credit card (automatic),95.11,6182.15,No
+8311-WXYZ45,Male,0,Yes,No,15,Yes,No,DSL,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check,86.6,1299.0,No
+7787-WXYZ98,Female,0,Yes,Yes,4,Yes,No,DSL,Yes,No,No,No,Yes,No,One year,Yes,Credit card (automatic),78.94,315.76,No
+5445-EFGH16,Male,1,No,Yes,60,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Credit card (automatic),87.93,5275.8,Yes
+8052-EFGH80,Female,0,Yes,No,61,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes,One year,No,Mailed check,107.31,6545.91,No
+8102-IJKL51,Male,0,No,No,20,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,32.8,656.0,No
+9636-WXYZ65,Female,0,Yes,No,10,Yes,No,DSL,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),84.63,846.3,Yes
+9227-IJKL77,Male,0,No,Yes,34,Yes,Yes,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,No,Mailed check,109.99,3739.66,Yes
+2798-WXYZ10,Female,0,Yes,No,48,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),31.16,1495.68,No
+6291-IJKL54,Female,0,No,No,33,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,One year,No,Mailed check,93.35,3080.55,No
+7284-EFGH31,Male,1,Yes,No,61,Yes,No,DSL,No,No,Yes,No,Yes,No,One year,Yes,Bank transfer (automatic),76.78,4683.58,No
+8285-ABCD95,Female,0,No,No,10,Yes,Yes,DSL,No,No,Yes,Yes,Yes,No,One year,No,Credit card (automatic),94.63,946.3,No
+4097-ABCD24,Male,0,Yes,No,54,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Mailed check,64.38,3476.52,Yes
+1009-IJKL51,Female,0,Yes,Yes,65,Yes,Yes,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),103.55,6730.75,No
+7295-IJKL58,Female,0,No,Yes,1,Yes,No,Fiber optic,No,No,No,Yes,No,No,Two year,Yes,Mailed check,80.5,80.5,No
+4225-EFGH46,Female,0,No,Yes,5,Yes,Yes,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,98.82,494.1,Yes
+6699-WXYZ33,Female,0,No,No,15,Yes,No,DSL,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,78.52,1177.8,Yes
+7674-IJKL69,Male,0,No,No,28,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,No,Month-to-month,Yes,Mailed check,100.06,2801.68,No
+4273-ABCD27,Female,0,No,No,23,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,Month-to-month,No,Bank transfer (automatic),89.9,2067.7,Yes
+6010-IJKL83,Male,0,Yes,Yes,17,Yes,No,Fiber optic,Yes,No,No,No,No,Yes,Month-to-month,No,Credit card (automatic),93.62,1591.54,No
+4040-EFGH78,Male,0,Yes,No,13,Yes,No,Fiber optic,No,No,No,No,No,Yes,Two year,Yes,Electronic check,94.94,1234.22,No
+1482-IJKL42,Female,0,Yes,No,14,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,Two year,No,Mailed check,121.11,1695.54,No
+1630-ABCD90,Male,0,No,No,11,Yes,No,DSL,Yes,No,No,Yes,Yes,No,Two year,Yes,Electronic check,80.9,889.9,Yes
+9853-IJKL46,Male,0,Yes,No,28,Yes,No,Fiber optic,No,No,Yes,No,No,Yes,Two year,No,Bank transfer (automatic),96.82,2710.96,No
+1987-EFGH41,Male,0,Yes,Yes,42,Yes,No,Fiber optic,No,No,No,No,No,Yes,Two year,No,Credit card (automatic),94.34,3962.28,No
+9841-ABCD87,Female,0,No,No,61,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),47.8,2915.8,Yes
+2100-ABCD66,Female,0,No,No,64,Yes,Yes,DSL,Yes,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),81.44,5212.16,Yes
+8421-ABCD11,Male,0,Yes,Yes,31,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,Two year,No,Mailed check,96.17,2981.27,Yes
+2343-EFGH16,Male,0,Yes,Yes,10,Yes,No,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,73.74,737.4,Yes
+7780-EFGH50,Male,0,Yes,No,8,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,No,Bank transfer (automatic),106.39,851.12,Yes
+7602-EFGH33,Female,0,Yes,No,21,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),88.81,1865.01,No
+3349-EFGH77,Male,0,Yes,No,59,Yes,Yes,DSL,Yes,No,No,No,No,Yes,Month-to-month,Yes,Bank transfer (automatic),92.5,5457.5,Yes
+2241-WXYZ51,Female,0,No,Yes,50,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),32.58,1629.0,No
+7764-WXYZ45,Male,0,No,No,69,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),106.52,7349.88,Yes
+8843-EFGH82,Female,1,No,No,70,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),115.07,8054.9,No
+6472-EFGH79,Male,0,Yes,No,30,Yes,No,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,Yes,Credit card (automatic),91.5,2745.0,No
+3472-EFGH77,Female,0,No,No,17,Yes,Yes,DSL,Yes,No,Yes,No,No,No,One year,Yes,Credit card (automatic),83.3,1416.1,No
+2804-ABCD69,Female,0,Yes,Yes,20,Yes,No,Fiber optic,No,Yes,Yes,No,No,No,Two year,No,Bank transfer (automatic),86.37,1727.4,No
+4713-IJKL14,Male,0,Yes,No,48,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,32.25,1548.0,Yes
+3475-EFGH41,Female,1,No,No,2,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,41.6,83.2,No
+8397-IJKL59,Female,0,Yes,No,37,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,No,One year,No,Bank transfer (automatic),117.02,4329.74,No
+9258-WXYZ53,Female,1,Yes,No,1,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,No,Month-to-month,No,Electronic check,101.92,101.92,Yes
+3428-WXYZ12,Male,1,No,No,4,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,19.59,78.36,Yes
+9533-WXYZ11,Male,1,Yes,No,54,Yes,Yes,Fiber optic,No,No,No,Yes,Yes,No,Two year,Yes,Electronic check,106.35,5742.9,No
+6291-WXYZ90,Female,0,No,No,25,Yes,No,Fiber optic,Yes,No,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),108.15,2703.75,No
+4874-WXYZ96,Male,0,Yes,No,3,No,No phone service,DSL,No,Yes,No,No,Yes,No,Two year,No,Mailed check,63.2,189.6,No
+5211-IJKL31,Male,0,No,No,9,Yes,Yes,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Mailed check,117.0,1053.0,Yes
+4374-ABCD64,Female,0,Yes,No,34,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,No,Electronic check,106.14,3608.76,No
+1207-WXYZ71,Male,0,Yes,No,43,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),33.29,1431.47,No
+7813-ABCD64,Male,0,No,No,22,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,117.61,2587.42,Yes
+4083-ABCD25,Male,0,Yes,Yes,70,Yes,Yes,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,No,Electronic check,91.86,6430.2,No
+4719-IJKL12,Female,0,Yes,No,2,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),92.19,184.38,Yes
+2679-WXYZ32,Male,0,Yes,Yes,66,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,31.69,2091.54,No
+5443-EFGH14,Male,0,Yes,No,32,Yes,Yes,DSL,No,No,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,92.48,2959.36,Yes
+7099-IJKL74,Female,0,Yes,No,16,No,No phone service,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),61.89,990.24,No
+1285-ABCD93,Female,0,Yes,No,1,Yes,No,DSL,No,Yes,Yes,Yes,No,Yes,One year,Yes,Electronic check,81.58,81.58,No
+5037-WXYZ91,Female,1,No,No,72,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,One year,No,Credit card (automatic),97.36,7009.92,No
+5895-ABCD25,Female,0,Yes,No,48,Yes,Yes,Fiber optic,Yes,No,No,Yes,Yes,Yes,One year,No,Electronic check,123.66,5935.68,No
+3785-ABCD23,Male,0,No,No,50,Yes,Yes,Fiber optic,No,No,No,No,No,No,One year,Yes,Electronic check,97.94,4897.0,Yes
+5576-EFGH75,Female,1,Yes,Yes,13,Yes,No,DSL,No,No,Yes,No,No,No,Month-to-month,No,Bank transfer (automatic),67.38,875.94,Yes
+3408-ABCD11,Female,0,Yes,No,15,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),24.25,363.75,Yes
+3496-EFGH76,Male,1,No,Yes,53,Yes,No,DSL,No,No,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,65.59,3476.27,No
+6299-WXYZ32,Female,0,Yes,No,44,Yes,No,DSL,No,Yes,No,No,Yes,Yes,Two year,No,Electronic check,80.12,3525.28,No
+2689-IJKL91,Male,0,No,No,8,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,One year,No,Credit card (automatic),116.99,935.92,No
+5406-WXYZ44,Female,0,Yes,No,46,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Bank transfer (automatic),87.79,4038.34,No
+9597-EFGH24,Female,0,No,Yes,69,Yes,Yes,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Electronic check,93.34,6440.46,Yes
+5437-IJKL21,Female,0,No,Yes,19,Yes,No,DSL,No,Yes,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),95.47,1813.93,No
+1560-WXYZ47,Female,0,No,No,38,Yes,No,DSL,No,Yes,Yes,Yes,No,Yes,One year,No,Electronic check,81.02,3078.76,No
+9785-ABCD44,Female,0,No,No,11,Yes,No,Fiber optic,No,Yes,No,No,No,No,Two year,No,Mailed check,86.43,950.73,No
+8629-WXYZ76,Male,0,No,No,43,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,108.25,4654.75,No
+8693-ABCD24,Male,1,Yes,No,20,Yes,No,Fiber optic,No,No,No,Yes,No,No,Month-to-month,Yes,Mailed check,86.33,1726.6,Yes
+8842-WXYZ11,Female,1,Yes,No,20,Yes,No,Fiber optic,No,Yes,No,No,No,No,Two year,No,Electronic check,88.34,1766.8,No
+3978-WXYZ87,Male,0,No,Yes,21,Yes,No,Fiber optic,No,No,No,No,No,Yes,One year,No,Mailed check,86.71,1820.91,No
+6907-WXYZ19,Male,0,Yes,No,57,Yes,Yes,DSL,Yes,No,Yes,Yes,Yes,No,One year,Yes,Mailed check,104.31,5945.67,No
+6656-WXYZ34,Male,0,Yes,No,50,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,45.31,2265.5,No
+5259-EFGH23,Female,0,No,Yes,26,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,24.23,629.98,Yes
+5917-WXYZ61,Female,0,Yes,No,30,No,No phone service,DSL,Yes,No,No,No,No,No,One year,Yes,Mailed check,52.08,1562.4,No
+3530-ABCD15,Female,1,No,Yes,31,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),66.05,2047.55,Yes
+2048-ABCD17,Male,0,No,No,42,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,74.04,3109.68,Yes
+3964-WXYZ77,Male,0,No,Yes,68,Yes,No,DSL,Yes,No,No,No,No,No,Two year,Yes,Bank transfer (automatic),67.74,4606.32,No
+1536-EFGH77,Female,0,No,No,61,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,111.06,6774.66,Yes
+8340-IJKL21,Female,1,Yes,Yes,61,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,Month-to-month,Yes,Mailed check,99.95,6096.95,No
+8967-IJKL22,Male,0,Yes,No,70,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,One year,Yes,Mailed check,99.13,6939.1,No
+9734-WXYZ29,Male,0,Yes,No,68,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes,Two year,Yes,Credit card (automatic),103.77,7056.36,No
+6777-ABCD69,Male,0,Yes,No,17,No,No phone service,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,87.2,1482.4,No
+3494-WXYZ41,Male,0,No,No,19,Yes,No,Fiber optic,Yes,Yes,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,106.08,2015.52,No
+2884-EFGH11,Female,0,No,No,51,Yes,No,DSL,No,No,Yes,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),91.24,4653.24,No
+6179-EFGH92,Male,1,Yes,Yes,70,Yes,Yes,DSL,No,Yes,No,Yes,No,Yes,Two year,Yes,Credit card (automatic),94.39,6607.3,No
+7430-EFGH14,Male,0,Yes,No,63,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,Yes,One year,No,Credit card (automatic),109.87,6921.81,No
+7488-WXYZ20,Female,0,No,Yes,30,Yes,No,DSL,Yes,Yes,No,No,No,No,Month-to-month,Yes,Mailed check,74.6,2238.0,Yes
+1689-ABCD40,Male,0,Yes,No,25,Yes,No,DSL,No,Yes,No,No,No,Yes,Month-to-month,Yes,Mailed check,77.33,1933.25,Yes
+6175-EFGH82,Male,0,No,No,71,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),41.11,2918.81,No
+6078-EFGH18,Female,0,Yes,No,26,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Two year,No,Mailed check,117.12,3045.12,No
+6448-IJKL71,Male,0,No,No,56,Yes,No,DSL,No,Yes,Yes,No,Yes,No,Two year,Yes,Bank transfer (automatic),84.76,4746.56,No
+7406-IJKL25,Male,0,No,Yes,22,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Credit card (automatic),92.26,2029.72,Yes
+7907-ABCD13,Male,0,No,Yes,19,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),114.15,2168.85,Yes
+2638-IJKL26,Female,0,No,Yes,31,Yes,No,DSL,Yes,Yes,Yes,No,No,Yes,Month-to-month,No,Mailed check,83.04,2574.24,Yes
+2382-IJKL61,Female,0,Yes,No,26,Yes,No,DSL,No,No,Yes,Yes,No,Yes,Two year,Yes,Mailed check,82.42,2142.92,No
+4292-IJKL45,Male,1,Yes,Yes,42,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),47.14,1979.88,No
+5517-EFGH59,Female,0,No,Yes,41,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,87.95,3605.95,No
+8870-WXYZ16,Male,0,Yes,No,23,Yes,Yes,DSL,No,Yes,Yes,Yes,No,Yes,Month-to-month,Yes,Mailed check,100.51,2311.73,No
+2549-EFGH95,Male,0,No,No,47,Yes,No,Fiber optic,No,No,No,No,Yes,No,One year,No,Electronic check,91.27,4289.69,Yes
+4716-WXYZ64,Female,0,No,No,13,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Electronic check,99.81,1297.53,Yes
+5481-WXYZ30,Male,0,No,No,66,Yes,Yes,DSL,No,No,Yes,No,No,Yes,Two year,Yes,Mailed check,93.27,6155.82,No
+3293-WXYZ88,Male,0,No,Yes,66,Yes,No,DSL,No,Yes,No,No,Yes,No,One year,No,Credit card (automatic),78.33,5169.78,No
+7793-EFGH67,Female,0,No,No,16,Yes,No,DSL,No,Yes,No,Yes,Yes,No,Month-to-month,No,Electronic check,83.51,1336.16,Yes
+7007-EFGH14,Male,0,No,No,28,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,33.03,924.84,No
+7356-WXYZ94,Male,0,Yes,Yes,35,Yes,No,DSL,No,No,Yes,Yes,Yes,No,Two year,No,Mailed check,79.88,2795.8,No
+3385-ABCD54,Male,0,Yes,Yes,41,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes,Month-to-month,Yes,Electronic check,98.81,4051.21,No
+1671-IJKL90,Male,1,Yes,No,31,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),48.31,1497.61,No
+5592-IJKL20,Female,0,No,No,32,Yes,No,DSL,No,Yes,No,No,No,Yes,Two year,No,Credit card (automatic),74.9,2396.8,No
+5798-ABCD61,Male,0,Yes,Yes,54,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Electronic check,42.46,2292.84,No
+6887-EFGH35,Male,1,No,No,72,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),30.07,2165.04,No
+6827-WXYZ61,Male,1,Yes,No,59,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,41.42,2443.78,No
+5719-IJKL91,Male,0,No,No,41,Yes,No,DSL,No,Yes,No,No,No,No,Month-to-month,Yes,Credit card (automatic),66.92,2743.72,Yes
+5839-EFGH61,Female,0,Yes,No,66,Yes,Yes,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,113.36,7481.76,Yes
+4493-WXYZ30,Male,0,No,No,54,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,Yes,Electronic check,87.61,4730.94,Yes
+3672-ABCD73,Female,0,No,No,40,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,34.57,1382.8,No
+1016-IJKL18,Female,0,Yes,No,28,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,No,Credit card (automatic),87.77,2457.56,Yes
+9616-ABCD11,Female,0,Yes,No,37,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,No,One year,No,Electronic check,102.87,3806.19,No
+1571-IJKL38,Male,0,No,No,65,Yes,Yes,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),106.24,6905.6,No
+8177-WXYZ67,Male,0,No,No,55,Yes,Yes,DSL,Yes,No,No,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,108.39,5961.45,No
+9123-IJKL30,Male,0,Yes,No,4,Yes,No,Fiber optic,No,Yes,No,No,No,No,Two year,Yes,Credit card (automatic),87.59,350.36,No
+8451-EFGH43,Male,0,No,No,10,No,No phone service,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,80.99,809.9,No
+1775-EFGH95,Male,0,No,Yes,47,Yes,No,Fiber optic,No,No,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),94.61,4446.67,Yes
+3247-ABCD88,Male,0,No,No,14,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Mailed check,116.92,1636.88,No
+9080-IJKL96,Male,0,Yes,No,38,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,34.43,1308.34,Yes
+8340-EFGH78,Female,1,Yes,No,12,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),124.01,1488.12,Yes
+8083-ABCD96,Female,0,No,Yes,45,Yes,Yes,Fiber optic,Yes,Yes,Yes,Yes,Yes,No,Month-to-month,No,Credit card (automatic),125.28,5637.6,Yes
+5940-IJKL96,Male,0,No,No,17,Yes,No,Fiber optic,No,Yes,No,No,No,Yes,One year,Yes,Bank transfer (automatic),91.23,1550.91,No
+4456-ABCD60,Male,0,No,No,35,No,No phone service,Fiber optic,No,Yes,Yes,No,Yes,No,Two year,Yes,Electronic check,90.4,3164.0,No
+9599-EFGH33,Female,0,Yes,Yes,66,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Month-to-month,No,Mailed check,96.11,6343.26,Yes
+2668-IJKL30,Female,1,Yes,No,41,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,49.98,2049.18,Yes
+1365-IJKL20,Male,0,Yes,Yes,67,Yes,No,Fiber optic,No,Yes,No,Yes,Yes,Yes,One year,No,Mailed check,114.75,7688.25,No
+5531-EFGH92,Female,0,Yes,Yes,29,Yes,No,Fiber optic,No,Yes,No,No,No,No,Month-to-month,Yes,Mailed check,89.66,2600.14,No
+6510-EFGH37,Male,0,Yes,No,18,Yes,No,DSL,No,Yes,No,No,No,Yes,One year,Yes,Electronic check,73.48,1322.64,No
+9754-EFGH67,Male,0,Yes,No,20,Yes,No,DSL,No,No,Yes,No,No,Yes,One year,Yes,Bank transfer (automatic),79.91,1598.2,No
+9964-WXYZ17,Female,0,No,No,14,Yes,No,Fiber optic,Yes,Yes,No,No,No,Yes,Month-to-month,No,Bank transfer (automatic),99.55,1393.7,No
+6439-WXYZ47,Female,0,Yes,Yes,34,Yes,No,DSL,Yes,No,No,Yes,Yes,Yes,Two year,No,Electronic check,93.52,3179.68,No
+7511-IJKL90,Male,0,No,No,49,Yes,Yes,DSL,Yes,Yes,No,No,No,Yes,Two year,No,Bank transfer (automatic),92.16,4515.84,No
+2246-IJKL34,Male,0,No,Yes,54,Yes,No,Fiber optic,No,No,No,No,Yes,No,Two year,Yes,Mailed check,90.06,4863.24,No
+3376-WXYZ88,Male,0,No,Yes,31,Yes,No,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),94.66,2934.46,No
+2827-WXYZ77,Male,1,Yes,Yes,58,Yes,Yes,DSL,Yes,No,Yes,No,No,No,One year,Yes,Electronic check,89.47,5189.26,No
+9569-EFGH71,Female,0,No,No,42,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Two year,Yes,Bank transfer (automatic),101.84,4277.28,Yes
+7910-WXYZ19,Male,0,No,No,58,Yes,Yes,Fiber optic,Yes,No,Yes,No,No,No,Month-to-month,Yes,Electronic check,107.98,6262.84,No
+3196-IJKL21,Male,0,No,No,30,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,26.76,802.8,No
+6978-IJKL11,Male,1,No,No,25,Yes,Yes,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),122.22,3055.5,Yes
+1780-ABCD41,Female,0,No,Yes,63,Yes,No,Fiber optic,No,No,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),111.18,7004.34,No
+4983-IJKL41,Male,0,No,No,19,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,25.92,492.48,No
+9714-WXYZ24,Male,0,Yes,No,72,Yes,No,Fiber optic,Yes,No,Yes,Yes,No,No,Two year,Yes,Bank transfer (automatic),91.13,6561.36,No
+8569-EFGH82,Female,0,No,No,8,Yes,No,DSL,Yes,No,Yes,No,No,No,Two year,Yes,Credit card (automatic),66.08,528.64,No
+6784-IJKL68,Female,0,Yes,Yes,3,Yes,Yes,DSL,No,No,No,Yes,Yes,No,Two year,Yes,Electronic check,92.24,276.72,No
+5941-IJKL98,Male,0,No,No,67,Yes,No,Fiber optic,No,No,No,No,No,No,Month-to-month,Yes,Credit card (automatic),76.42,5120.14,Yes
+3461-IJKL94,Female,0,Yes,No,17,Yes,Yes,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),119.68,2034.56,No
+1685-ABCD30,Female,0,Yes,No,14,Yes,Yes,Fiber optic,Yes,Yes,No,No,No,Yes,Two year,Yes,Bank transfer (automatic),113.57,1589.98,No
+6341-EFGH48,Female,0,No,No,9,Yes,Yes,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,No,Electronic check,110.51,994.59,Yes
+5875-ABCD56,Male,0,No,Yes,62,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,No,One year,Yes,Electronic check,102.06,6327.72,Yes
+8697-ABCD22,Male,0,Yes,No,21,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),46.85,983.85,Yes
+8165-ABCD17,Male,0,Yes,Yes,37,Yes,No,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,105.16,3890.92,Yes
+1301-IJKL16,Female,0,No,No,11,Yes,No,DSL,No,No,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,84.64,931.04,Yes
+9789-WXYZ98,Male,0,Yes,No,20,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),43.98,879.6,Yes
+8003-ABCD22,Male,0,No,Yes,35,Yes,No,DSL,No,Yes,No,Yes,No,Yes,Two year,No,Electronic check,83.62,2926.7,No
+4537-WXYZ38,Male,0,Yes,No,53,Yes,No,Fiber optic,No,No,No,No,No,No,One year,Yes,Credit card (automatic),78.31,4150.43,No
+5558-IJKL36,Male,0,No,No,47,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),17.59,826.73,No
+5082-EFGH97,Female,0,No,Yes,52,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),132.43,6886.36,No
+9652-WXYZ52,Male,0,Yes,No,8,Yes,No,Fiber optic,Yes,No,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),108.6,868.8,Yes
+2724-ABCD65,Female,0,Yes,Yes,4,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Electronic check,113.47,453.88,Yes
+9706-EFGH28,Male,0,Yes,No,27,Yes,No,Fiber optic,Yes,Yes,No,No,Yes,No,Month-to-month,Yes,Mailed check,98.28,2653.56,Yes
+1022-ABCD39,Female,0,No,No,44,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Bank transfer (automatic),97.02,4268.88,No
+6926-IJKL34,Female,0,No,No,40,Yes,No,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Mailed check,85.45,3418.0,No
+8295-ABCD17,Female,0,No,No,47,Yes,No,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),98.86,4646.42,Yes
+9553-WXYZ25,Male,0,Yes,No,44,Yes,No,Fiber optic,No,No,No,Yes,Yes,Yes,Month-to-month,No,Bank transfer (automatic),103.43,4550.92,Yes
+7272-IJKL14,Female,0,Yes,No,48,Yes,Yes,DSL,Yes,No,No,No,No,No,Month-to-month,No,Electronic check,83.17,3992.16,No
+1514-ABCD13,Male,1,Yes,Yes,52,Yes,No,Fiber optic,No,No,No,No,Yes,Yes,One year,No,Credit card (automatic),104.67,5442.84,Yes
+6343-IJKL98,Female,1,Yes,No,68,Yes,Yes,Fiber optic,Yes,No,No,No,No,No,Month-to-month,Yes,Electronic check,99.61,6773.48,No
+4081-ABCD55,Female,0,No,No,11,Yes,No,Fiber optic,Yes,Yes,No,No,No,No,Month-to-month,No,Electronic check,93.25,1025.75,Yes
+3159-ABCD18,Male,0,No,Yes,4,Yes,No,Fiber optic,No,No,No,No,No,No,Two year,Yes,Bank transfer (automatic),82.0,328.0,Yes
+3547-IJKL95,Female,0,No,No,48,Yes,Yes,Fiber optic,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),129.67,6224.16,Yes
+3649-WXYZ63,Female,0,Yes,No,26,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No,Yes,Two year,No,Mailed check,123.11,3200.86,Yes
+4083-ABCD87,Male,0,No,No,39,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,No,Electronic check,115.77,4515.03,No
+2037-ABCD43,Female,0,No,Yes,58,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Mailed check,47.13,2733.54,No
+8604-ABCD29,Female,0,No,Yes,19,Yes,Yes,DSL,No,Yes,Yes,Yes,Yes,No,Month-to-month,Yes,Mailed check,100.35,1906.65,Yes
+3634-IJKL79,Female,0,No,Yes,58,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Electronic check,15.16,879.28,No
+8378-ABCD67,Male,0,Yes,No,28,Yes,No,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,77.51,2170.28,No
+3179-EFGH13,Male,0,Yes,Yes,66,Yes,Yes,DSL,Yes,Yes,Yes,No,No,No,One year,Yes,Bank transfer (automatic),94.22,6218.52,No
+2929-IJKL35,Male,0,No,No,10,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),34.26,342.6,Yes
+2828-WXYZ94,Male,0,Yes,Yes,58,Yes,Yes,DSL,Yes,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,107.99,6263.42,Yes
+3023-EFGH30,Female,0,Yes,No,14,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Two year,No,Electronic check,104.82,1467.48,No
+6891-IJKL66,Female,0,No,No,15,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),48.07,721.05,Yes
+6036-IJKL26,Male,0,No,No,33,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),25.1,828.3,No
+3563-ABCD23,Female,1,No,Yes,17,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),27.88,473.96,No
+4586-IJKL89,Female,0,Yes,No,24,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,95.31,2287.44,Yes
+7841-EFGH13,Female,1,Yes,Yes,30,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,Yes,One year,Yes,Electronic check,100.94,3028.2,Yes
+4959-WXYZ33,Female,1,No,No,62,Yes,No,DSL,Yes,Yes,Yes,Yes,No,Yes,Month-to-month,No,Mailed check,87.19,5405.78,No
+1161-WXYZ91,Male,0,No,No,13,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),120.04,1560.52,Yes
+4390-WXYZ92,Female,0,No,Yes,62,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,33.48,2075.76,No
+1663-ABCD85,Male,0,No,No,47,Yes,No,Fiber optic,No,No,No,Yes,Yes,No,Two year,Yes,Bank transfer (automatic),98.62,4635.14,No
+1541-WXYZ40,Female,1,No,No,16,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes,Two year,Yes,Electronic check,106.16,1698.56,No
+1867-IJKL28,Male,0,No,Yes,66,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,No,Mailed check,94.28,6222.48,Yes
+9623-ABCD64,Female,0,Yes,No,43,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),120.0,5160.0,Yes
+7256-EFGH27,Female,0,No,Yes,8,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,23.89,191.12,Yes
+1830-IJKL56,Male,0,No,No,3,Yes,Yes,DSL,No,No,Yes,No,No,No,Month-to-month,Yes,Bank transfer (automatic),79.54,238.62,Yes
+2019-WXYZ54,Male,0,No,No,12,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,No,One year,Yes,Mailed check,102.77,1233.24,No
+2283-IJKL56,Female,0,No,Yes,16,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,49.16,786.56,No
+3010-EFGH79,Female,0,No,No,59,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,118.88,7013.92,Yes
+3125-IJKL84,Female,1,Yes,No,49,Yes,Yes,DSL,No,Yes,Yes,No,Yes,No,Month-to-month,Yes,Mailed check,95.03,4656.47,Yes
+4471-ABCD70,Female,0,No,No,63,No,No phone service,Fiber optic,No,Yes,Yes,No,No,No,One year,No,Electronic check,78.29,4932.27,No
+9329-WXYZ12,Female,1,Yes,No,62,Yes,No,DSL,No,No,No,No,No,No,Two year,No,Bank transfer (automatic),61.63,3821.06,No
+6068-EFGH79,Female,0,No,No,49,No,No phone service,DSL,Yes,No,No,Yes,Yes,No,One year,No,Credit card (automatic),74.95,3672.55,No
+4920-EFGH60,Female,0,Yes,No,51,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,40.26,2053.26,No
+7900-EFGH51,Female,0,Yes,No,33,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,Two year,Yes,Electronic check,94.0,3102.0,No
+9738-WXYZ35,Male,0,Yes,No,30,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),40.04,1201.2,No
+8999-ABCD93,Male,0,No,No,59,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,43.64,2574.76,No
+3096-ABCD83,Male,0,Yes,No,15,Yes,No,Fiber optic,No,Yes,Yes,No,Yes,No,Month-to-month,No,Electronic check,96.69,1450.35,No
+9895-ABCD79,Female,0,Yes,No,23,Yes,Yes,DSL,No,Yes,No,Yes,Yes,Yes,Month-to-month,Yes,Mailed check,107.57,2474.11,No
+4331-WXYZ48,Female,1,No,No,45,Yes,No,Fiber optic,Yes,No,No,No,No,No,Month-to-month,No,Bank transfer (automatic),80.51,3622.95,No
+6105-EFGH10,Male,1,Yes,No,62,Yes,Yes,DSL,No,Yes,No,Yes,Yes,Yes,Two year,No,Electronic check,105.53,6542.86,No
+3839-ABCD79,Female,0,No,No,71,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),27.95,1984.45,Yes
+1685-IJKL69,Female,0,No,No,15,Yes,Yes,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,81.34,1220.1,Yes
+8736-EFGH93,Male,0,No,No,46,Yes,No,DSL,No,No,Yes,No,No,Yes,Two year,No,Electronic check,77.72,3575.12,No
+7868-WXYZ33,Male,0,Yes,No,64,Yes,No,Fiber optic,No,Yes,No,Yes,No,No,Two year,No,Electronic check,87.17,5578.88,No
+5713-WXYZ95,Male,1,No,Yes,46,Yes,No,DSL,No,No,No,No,No,Yes,One year,Yes,Bank transfer (automatic),67.24,3093.04,No
+5998-EFGH64,Female,0,Yes,No,56,Yes,No,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,No,Bank transfer (automatic),77.75,4354.0,No
+4291-WXYZ19,Female,0,Yes,No,44,Yes,No,Fiber optic,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Electronic check,105.87,4658.28,No
+3014-WXYZ98,Male,1,Yes,No,29,Yes,Yes,DSL,No,Yes,No,No,Yes,No,Month-to-month,Yes,Electronic check,91.6,2656.4,Yes
+1204-WXYZ53,Female,0,No,Yes,62,Yes,No,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),70.18,4351.16,No
+6347-IJKL93,Male,1,Yes,Yes,52,Yes,No,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,No,Credit card (automatic),97.42,5065.84,No
+9017-WXYZ66,Male,0,No,No,54,Yes,No,Fiber optic,No,No,No,No,No,No,One year,Yes,Mailed check,79.31,4282.74,No
+1689-ABCD16,Male,0,No,No,57,No,No phone service,Fiber optic,No,Yes,No,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),88.32,5034.24,Yes
+1671-IJKL84,Female,0,No,Yes,66,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,123.84,8173.44,Yes
+2171-IJKL24,Female,0,Yes,No,22,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,122.88,2703.36,Yes
+7342-ABCD51,Male,0,No,No,20,No,No phone service,Fiber optic,No,No,No,Yes,Yes,Yes,One year,Yes,Electronic check,96.26,1925.2,No
+3539-IJKL23,Male,0,No,Yes,33,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),43.38,1431.54,No
+6432-ABCD67,Male,0,No,No,72,Yes,Yes,DSL,Yes,No,Yes,No,Yes,Yes,One year,No,Mailed check,107.01,7704.72,No
+7164-WXYZ78,Female,0,Yes,No,25,No,No phone service,Fiber optic,Yes,No,Yes,No,No,Yes,Month-to-month,Yes,Credit card (automatic),93.44,2336.0,Yes
+4670-WXYZ46,Female,0,No,No,46,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),30.95,1423.7,No
+2938-EFGH98,Male,0,Yes,No,57,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),32.84,1871.88,No
+7588-ABCD42,Male,0,Yes,No,5,Yes,No,DSL,No,Yes,No,No,Yes,No,Month-to-month,No,Electronic check,77.49,387.45,Yes
+8345-ABCD77,Male,0,Yes,No,55,Yes,Yes,DSL,No,No,No,Yes,No,Yes,Two year,No,Electronic check,90.72,4989.6,No
+7633-ABCD80,Female,0,No,No,61,Yes,Yes,Fiber optic,Yes,No,Yes,Yes,No,No,Two year,Yes,Credit card (automatic),108.12,6595.32,No
+1597-EFGH42,Male,0,Yes,Yes,8,Yes,No,DSL,No,Yes,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),92.46,739.68,No
+1572-WXYZ37,Male,0,Yes,Yes,16,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),27.07,433.12,No
+8097-EFGH50,Male,0,No,No,48,Yes,No,Fiber optic,Yes,Yes,No,Yes,Yes,Yes,One year,No,Electronic check,117.79,5653.92,No
+7566-WXYZ58,Female,0,No,No,61,Yes,No,Fiber optic,No,No,No,No,Yes,No,Month-to-month,Yes,Mailed check,93.05,5676.05,Yes
+5624-WXYZ79,Female,0,Yes,Yes,15,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,Yes,Two year,Yes,Bank transfer (automatic),113.22,1698.3,No
+2517-WXYZ74,Male,1,No,No,65,Yes,No,Fiber optic,Yes,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,94.73,6157.45,Yes
+2537-WXYZ66,Female,0,Yes,Yes,22,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,No,One year,Yes,Mailed check,106.92,2352.24,No
+4137-WXYZ25,Female,0,Yes,No,3,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,26.0,78.0,Yes
+4750-WXYZ85,Male,0,Yes,No,54,Yes,Yes,DSL,Yes,No,No,No,Yes,No,Month-to-month,Yes,Electronic check,92.43,4991.22,Yes
+9535-EFGH49,Female,0,No,No,14,Yes,Yes,DSL,Yes,No,No,Yes,No,Yes,One year,Yes,Electronic check,98.86,1384.04,No
+6413-IJKL68,Male,1,Yes,No,36,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,116.51,4194.36,No
+1610-IJKL72,Female,0,Yes,Yes,67,Yes,Yes,DSL,No,Yes,Yes,No,No,No,Month-to-month,Yes,Electronic check,81.44,5456.48,Yes
+6055-IJKL16,Male,0,Yes,No,10,Yes,Yes,Fiber optic,No,No,Yes,Yes,No,Yes,Month-to-month,No,Bank transfer (automatic),119.35,1193.5,Yes
+3324-IJKL35,Male,0,No,Yes,49,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,49.89,2444.61,No
+6774-IJKL94,Female,0,Yes,No,65,Yes,Yes,Fiber optic,No,Yes,No,No,No,No,Two year,No,Electronic check,99.33,6456.45,No
+2749-IJKL23,Female,0,Yes,Yes,57,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),45.95,2619.15,No
+8548-ABCD49,Female,0,Yes,No,27,No,No phone service,DSL,No,No,No,No,No,Yes,Month-to-month,Yes,Mailed check,62.77,1694.79,No
+3105-IJKL35,Female,0,Yes,No,5,Yes,Yes,DSL,No,Yes,Yes,No,No,Yes,Month-to-month,No,Mailed check,97.36,486.8,Yes
+5976-EFGH75,Male,0,No,No,71,Yes,Yes,DSL,No,No,No,Yes,Yes,Yes,Two year,No,Bank transfer (automatic),104.68,7432.28,No
+6879-WXYZ12,Male,0,No,No,57,Yes,Yes,DSL,No,Yes,Yes,Yes,No,No,Month-to-month,Yes,Credit card (automatic),86.15,4910.55,No
+8264-WXYZ15,Female,0,Yes,No,15,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,45.81,687.15,No
+7744-EFGH59,Female,0,Yes,Yes,30,No,No phone service,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,Yes,Mailed check,76.92,2307.6,No
+6546-EFGH78,Female,0,Yes,Yes,20,Yes,No,Fiber optic,No,Yes,Yes,Yes,No,No,Two year,Yes,Bank transfer (automatic),98.9,1978.0,No
+3551-IJKL83,Male,1,Yes,No,37,Yes,No,Fiber optic,No,No,Yes,No,Yes,No,Month-to-month,Yes,Electronic check,98.74,3653.38,No
+1007-IJKL50,Female,0,Yes,Yes,3,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),34.78,104.34,Yes
+9676-ABCD81,Male,1,No,Yes,41,Yes,No,DSL,No,No,No,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),80.12,3284.92,No
+7710-ABCD56,Male,0,No,No,39,Yes,Yes,DSL,Yes,Yes,No,No,Yes,No,Month-to-month,No,Credit card (automatic),98.31,3834.09,Yes
+9078-IJKL91,Male,0,No,No,26,Yes,No,DSL,No,Yes,No,No,Yes,No,One year,No,Electronic check,74.27,1931.02,No
+7971-IJKL79,Female,0,No,No,2,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes,Month-to-month,No,Electronic check,124.22,248.44,Yes
+3822-IJKL12,Male,0,No,No,23,Yes,No,DSL,Yes,No,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),82.53,1898.19,Yes
+1258-EFGH49,Female,0,No,No,23,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,33.18,763.14,No
+7629-ABCD10,Female,0,Yes,Yes,16,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,134.86,2157.76,No
+6110-IJKL17,Male,0,No,No,9,Yes,Yes,Fiber optic,No,No,Yes,No,No,Yes,Two year,No,Bank transfer (automatic),107.56,968.04,Yes
+1612-IJKL57,Male,1,Yes,No,13,Yes,No,Fiber optic,Yes,No,Yes,No,No,No,Two year,No,Electronic check,85.56,1112.28,No
+4690-ABCD13,Female,0,No,No,28,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,98.16,2748.48,No
+8133-WXYZ28,Female,0,No,Yes,27,Yes,Yes,Fiber optic,No,No,Yes,Yes,Yes,No,Month-to-month,No,Credit card (automatic),116.2,3137.4,Yes
