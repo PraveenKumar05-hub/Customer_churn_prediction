@@ -34,6 +34,9 @@ Target:
 
 Churn
 
+Live Link:
+
+https://custochurnprediction.streamlit.app/
 
 ## Technologies Used
 
