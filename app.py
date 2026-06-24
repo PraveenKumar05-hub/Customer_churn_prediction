@@ -286,55 +286,124 @@ elif menu=="Prediction":
             round(probability,2),
             "%"
         )
-    
-    #Create Dashboard Page
 
-    elif menu=="Dashboard":
+        # Create Dashboard Page
 
+elif menu == "Dashboard":
 
-        st.title(
-        "Customer Analytics Dashboard"
-    )
+    st.title("📊 Customer Analytics Dashboard")
 
 
-    df=pd.read_csv(
+    # Load Dataset
+
+    df = pd.read_csv(
         "dataset/customer_churn.csv"
     )
 
 
-    st.metric(
-        "Total Customers",
-        len(df)
+    # Total Customers Section
+
+    st.subheader("Customer Summary")
+
+
+    col1, col2 = st.columns(2)
+
+
+    with col1:
+
+        st.metric(
+            "Total Customers",
+            df.shape[0]
+        )
+
+
+    with col2:
+
+        churn_percentage = (
+            df["Churn"].value_counts()["Yes"]
+            /
+            len(df)
+        ) * 100
+
+
+        st.metric(
+            "Churn Percentage",
+            str(round(churn_percentage,2))+"%"
+        )
+
+
+
+    # Churn Distribution Chart
+
+    st.subheader(
+        "Active vs Churn Customers"
     )
 
 
-    churn_rate = (
-    df["Churn"].value_counts()["Yes"]
-    /
-    len(df)
-    )*100
-
-
-
-    st.metric(
-        "Churn Percentage",
-        round(churn_rate,2)
+    fig, ax = plt.subplots(
+        figsize=(6,4)
     )
 
 
-
-    fig,ax=plt.subplots()
-
-
-    df["Churn"].value_counts().plot(
-
-        kind="pie",
-
-        autopct="%1.1f%%",
-
+    sns.countplot(
+        data=df,
+        x="Churn",
         ax=ax
-
     )
 
 
     st.pyplot(fig)
+
+
+
+    # Contract Analysis
+
+    st.subheader(
+        "Contract Type Analysis"
+    )
+
+
+    fig2, ax2 = plt.subplots(
+        figsize=(8,4)
+    )
+
+
+    sns.countplot(
+        data=df,
+        x="Contract",
+        hue="Churn",
+        ax=ax2
+    )
+
+
+    plt.xticks(
+        rotation=45
+    )
+
+
+    st.pyplot(fig2)
+
+
+
+    # Monthly Charges
+
+    st.subheader(
+        "Monthly Charges Analysis"
+    )
+
+
+    fig3, ax3 = plt.subplots(
+        figsize=(8,4)
+    )
+
+
+    sns.histplot(
+        data=df,
+        x="MonthlyCharges",
+        hue="Churn",
+        kde=True,
+        ax=ax3
+    )
+
+
+    st.pyplot(fig3)
